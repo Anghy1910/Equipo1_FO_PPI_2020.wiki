@@ -1,4 +1,5 @@
-# <b>Titulo del proyecto</b>
+# <b>Bonhomía</b>
+<p>El nombre del proyecto es Bonhomía; esto significa la sencillez unida con la bondad en el carácter y viene del francés bon(bueno) homme(hombre)</p>
 
 ## <b>Diagrama de espina de pescado</b>
 <p>No se pueden adjuntar imágenes</p>
@@ -7,6 +8,9 @@
 
 ## <b>Descripción del problema</b>
 <p>El poco desarrollo de la inteligencia emocional en los jóvenes adultos y el mal manejo de las situaciones en la vida cotidiana respecto al control que tienen sobre sus emociones. Se da a causa de diferentes factores como el entorno, las situaciones y el comportamiento del individuo teniendo como resultado una reacción negativa o arrebatos emocionales generando conflictos constantes, malas relaciones interpersonales y una mala comunicación.</p>
+
+## <b>Levantamiento de requisitos </b>
+<b>Actores:<b><p>Usuario</p>
 
 ## <b>Identificación de los interesados</b>
 <p>No puede adjuntarse imágenes/cuadros</p>
