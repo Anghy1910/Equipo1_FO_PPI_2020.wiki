@@ -999,7 +999,8 @@ Ahora se encuentra variedad de páginas o aplicaciones acerca de la inteligencia
 
 <p>Es una aplicación la cual busca aportar al aprendizaje de los niños por medio de dispositivos MultiTouch. Esta cuenta con diversas actividades entorno a lo que se relaciona con la teoría de la mente.
 Además, este se dirige especialmente a niños y niñas con el trastorno del espectro autista pero que de igual forma sirve para todos tipos de niños y niñas.</p>
-![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Proyect%40retratos.png)
+
+
 
 <b>• Proyect@ emociones</b>
 
