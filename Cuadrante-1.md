@@ -7,28 +7,28 @@
 ## <b>Levantamiento de requisitos </b>
 <b>Actores:Usuario<b>
 ### <b>Requisitos funcionales</b>
-<p>o Los jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
-<p>o Preguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
-<p>o Las personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
-<p>o Estrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
-<p>o Reporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
-<p>o Test del usuario después de registrarse para ver su estado de ánimo.</p>
-<p>o Diversas opciones de música para el usuario y que se sienta cómodo.</p>
-<p>o Preguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
-<p>o Mensajes emergentes con recordatorios, tips y mensajes positivos.</p>
-<p>o Temporizador para realizar actividades y pausas activas colocados por el usuario.</p>
-<p>o Sincronizar con otra aplicación para eventos importantes del usuario.</p>
+> <p>o Los jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
+> <p>o Preguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
+> <p>o Las personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
+> <p>o Estrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
+> <p>o Reporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
+> <p>o Test del usuario después de registrarse para ver su estado de ánimo.</p>
+> <p>o Diversas opciones de música para el usuario y que se sienta cómodo.</p>
+> <p>o Preguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
+> <p>o Mensajes emergentes con recordatorios, tips y mensajes positivos.</p>
+> <p>o Temporizador para realizar actividades y pausas activas colocados por el usuario.</p>
+> <p>o Sincronizar con otra aplicación para eventos importantes del usuario.</p>
 
 ### <b>Requisitos no funcionales</b>
-<p>o Aplicación dinámica y fácil de usar.</p>
-<p>o Interfaz del usuario con colores suaves y amigables.</p>
-<p>o Trato de la app al usuario que le resulte familiar.</p>
-<p>o Buena seguridad de los datos.</p>
-<p>o Interfaz con poco texto</p>
+> <p>o Aplicación dinámica y fácil de usar.</p>
+> <p>o Interfaz del usuario con colores suaves y amigables.</p>
+> <p>o Trato de la app al usuario que le resulte familiar.</p>
+> <p>o Buena seguridad de los datos.</p>
+> <p>o Interfaz con poco texto</p>
 
 ### <b>Como se va a hacer</b>
-<p>o Aprendizaje autónomo de la IA.</p>
-<p>o Usar base de datos para almacenar las respuestas del usuario.</p>
+> <p>o Aprendizaje autónomo de la IA.</p>
+> <p>o Usar base de datos para almacenar las respuestas del usuario.</p>
 
 ## <b>Diagrama de espina de pescado</b>
 
@@ -41,7 +41,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Jóvenes adultos</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Profesores - Asesores</td>
 </tr>
 <tr>
@@ -119,7 +119,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Campo de la salud enfocado en psicología</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Medios de comunicación que hablan de la salud</td>
 </tr>
 <tr>
@@ -197,7 +197,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Hackers</td>
 </tr>
 <tr>
@@ -236,7 +236,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Competencia</td>
 </tr>
 <tr>
@@ -275,7 +275,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Instituciones educativas - Empresas</td>
 </tr>
 <tr>
@@ -314,7 +314,7 @@
 
 <table>
 <tr>
-  <td><p>Nombre</p></td>
+  <td><b>Nombre</b></td>
   <td>Desarrolladores</td>
 </tr>
 <tr>
@@ -372,28 +372,28 @@
 </tr>
 
 <tr>
-  <td>* Jóvenes adultos
-Usuarios interesados en conocer cómo mejorar su inteligencia emocional
-* Instituciones educativas/Empresas
-Clientes que buscan mejorar el desempeño emocional de sus miembros
-* Profesores/Asesores
-Interesados que brindan asesorías a desarrolladores
-* Campo de la salud
-Cliente interesado en mejorar el conocimiento de las emociones en sus miembros y afiliados
+  <td><p>* Jóvenes adultos</p>
+<p>Usuarios interesados en conocer cómo mejorar su inteligencia emocional</p>
+<p>* Instituciones educativas/Empresas</p>
+<p>Clientes que buscan mejorar el desempeño emocional de sus miembros</p>
+<p>* Profesores/Asesores</p>
+<p>Interesados que brindan asesorías a desarrolladores</p>
+<p>* Campo de la salud</p>
+<p>Cliente interesado en mejorar el conocimiento de las emociones en sus miembros y afiliados</p>
 </td>
-  <td>* Crear espacios con una mejor convivencia entre los individuos.
-* Mejorar el control de los usuarios sobre las emociones y sus impulsos.
-* Ayudar a que los usuarios expresen sus emociones de manera asertiva 
+  <td><p>* Crear espacios con una mejor convivencia entre los individuos.</p>
+<p>* Mejorar el control de los usuarios sobre las emociones y sus impulsos.</p>
+<p>* Ayudar a que los usuarios expresen sus emociones de manera asertiva </p>
 </td>
-  <td>* Una interfaz agradable y calmada para el usuario
-* Permitir al usuario escoger entre diversas estrategias para liberar sus emociones
-* El usuario tiene la posibilidad de escoger música relajante
-* Dar ánimos al usuario a través de mensajes positivos en cualquier momento del día
+  <td><p>* Una interfaz agradable y calmada para el usuario</p>
+<p>* Permitir al usuario escoger entre diversas estrategias para liberar sus emociones</p>
+<p>* El usuario tiene la posibilidad de escoger música relajante</p>
+<p>* Dar ánimos al usuario a través de mensajes positivos en cualquier momento del día</p>
 </td>
-  <td>* Es lúdico y didáctico
-* Ayudar a las personas a que realicen actividades para expresar sus emociones
-* Hacer que el individuo desarrolle una mejor forma de relacionarse con los demás al entender sus emociones
-* El aplicativo da un trato familiar al usuario.
+  <td><p>* Es lúdico y didáctico</p>
+<p>* Ayudar a las personas a que realicen actividades para expresar sus emociones</p>
+<p>* Hacer que el individuo desarrolle una mejor forma de relacionarse con los demás al entender sus emociones</p>
+<p>* El aplicativo da un trato familiar al usuario.</p>
 </td>
 </tr>
 </table>
@@ -462,10 +462,10 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 
 ### <b>• Actores</b>
 
-<p>o Usuarios registrados </p>
-<p>o Usuarios no registrados</p>
-<p>o Administrador</p>
-<p>o Sistema</p>
+> <p>o Usuarios registrados </p>
+> <p>o Usuarios no registrados</p>
+> <p>o Administrador</p>
+> <p>o Sistema</p>
 
 ### <b>• Casos de uso</b>
 > <p>o Ver página principal </p>
@@ -558,8 +558,8 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>• Haber ingresado a la pagina</td>
-  <td>• Haber ingresado al formulario de registro</td>
+  <td><p>• Haber ingresado a la pagina</p>
+  <p>• Haber ingresado al formulario de registro</p></td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -677,8 +677,8 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>• Iniciar sesión</td>
-  <td>• Llevar mínimo una semana usando el sistema</td>
+  <td><p>• Iniciar sesión</p>
+  <p>• Llevar mínimo una semana usando el sistema</p></td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -686,8 +686,6 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
 </table>
-
-
 
 ## <b>Especificación de requisitos</b>
 
@@ -760,7 +758,7 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 
 <p>2. Como usuario quiero diversas estrategias lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
 
-<b>• Escenario 1</b><
+<b>• Escenario 1</b>
 
 <p>Dado que haya iniciado sesión</p>
 <p>Cuando haya escogido la actividad que quiere realizar</p>
@@ -850,12 +848,11 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 
 ### <b>Emociones</b>
 
-<p>Antes de los 90 el estudio del cerebro humano se centraba en el pensamiento racional ya que esta era la función principal del cerebro y que las emociones bloqueaban esa función. Pero gracias a neurocientíficos como Antonio Damasio y al desarrollo de nuevas técnicas de neuroimagen, se demostró que las emociones son clave a la hora de tomar decisiones correctas.
-Aunque la falta de control sobre las emociones puede dar conductas poco convenientes, los estudios demostraron que su ausencia lleva a una conducta irracional en la toma de decisiones. Es decir, las emociones adquieren un papel fundamental en la toma de decisiones y en la conducta, siendo el motor que impulsa a la acción y ayuda a seleccionar la conducta más idónea. 
-Las emociones son información sobre cómo debemos actuar ante lo que ocurre para darnos lo que nuestro cuerpo considera que necesitamos. Cuanto mejor las conozcamos mejor Inteligencia Emocional tendremos y más felices estaremos, porque sabremos darnos lo que necesitamos en cada momento.
-Pensamiento => Emociones => Acción => Resultado
-Paul Ekman, fue un psicólogo que estudio las emociones básicas y expresiones que estas emociones reflejaban en las caras. Ekman localizó una tribu que jamás había estado en contacto con la sociedad actual, para así tener una muestra aislada de posibles factores que hubieran podido crear otras emociones que no pertenecieran a ellos de forma natural. Este psicólogo concluyó que existen 6 emociones básicas que corresponden con expresiones biológicas universales de la especie humana: ira, tristeza, miedo, sorpresa, asco y alegría.
-</p>
+<p>Antes de los 90 el estudio del cerebro humano se centraba en el pensamiento racional ya que esta era la función principal del cerebro y que las emociones bloqueaban esa función. Pero gracias a neurocientíficos como Antonio Damasio y al desarrollo de nuevas técnicas de neuroimagen, se demostró que las emociones son clave a la hora de tomar decisiones correctas.</p>
+<p>Aunque la falta de control sobre las emociones puede dar conductas poco convenientes, los estudios demostraron que su ausencia lleva a una conducta irracional en la toma de decisiones. Es decir, las emociones adquieren un papel fundamental en la toma de decisiones y en la conducta, siendo el motor que impulsa a la acción y ayuda a seleccionar la conducta más idónea.</p>
+<p>Las emociones son información sobre cómo debemos actuar ante lo que ocurre para darnos lo que nuestro cuerpo considera que necesitamos. Cuanto mejor las conozcamos mejor Inteligencia Emocional tendremos y más felices estaremos, porque sabremos darnos lo que necesitamos en cada momento.</p>
+<p>Pensamiento => Emociones => Acción => Resultado</p>
+<p>Paul Ekman, fue un psicólogo que estudio las emociones básicas y expresiones que estas emociones reflejaban en las caras. Ekman localizó una tribu que jamás había estado en contacto con la sociedad actual, para así tener una muestra aislada de posibles factores que hubieran podido crear otras emociones que no pertenecieran a ellos de forma natural. Este psicólogo concluyó que existen 6 emociones básicas que corresponden con expresiones biológicas universales de la especie humana: ira, tristeza, miedo, sorpresa, asco y alegría.</p>
 
 ### <b>Diferencia entre emoción, sentimiento y sensación</b>
 
@@ -869,19 +866,19 @@ Paul Ekman, fue un psicólogo que estudio las emociones básicas y expresiones q
 La manera en que las emociones y sentimientos de emoción influyen en nuestra toma de decisiones se produce a través de los marcadores somáticos. 
 </p>
 
-<b>• Miedo:<b> <p>Aparece por distanciamiento, separación o pérdida del vínculo. También por desengaños, al sentirnos defraudados o al perder la esperanza, cuando fracasamos y cuando perdemos la autoestima y cuando perdemos a un ser querido. Es la sensación de angustia que se genera ante la percepción de una amenaza. Esta emoción siempre va a depender de nuestras experiencias y de los recursos que tengamos para evaluar si esa situación es amenazante en sí o no.</p>
-<b>• Tristeza<b> <p>Es un estado anímico que ocurre por un acontecimiento desfavorable que suele manifestarse con signos exteriores como el llanto, pesimismo, melancolía, falta de ánimo, baja autoestima, en otros estados de insatisfacción</p>
-<b>• Enfado<b> <p>Se encuentra en la sensación de hallarse amenazado de forma física, a nuestra autoestima o a nuestro amor propio, a nuestros límites o frustrado en conseguir un determinado objetivo. Esta emoción activa dos diferentes tipos de respuesta: la lucha o la huida.</p>
-<b>• Alegria<b> <p>Es algo generado por algún hecho, puede durar unas horas, pero que no deja de ser específico en la línea de tiempo mientras que la felicidad es un estado de ánimo persistente en el tiempo, es una consecuencia del desarrollo de tu vida y de cómo eso te hace sentir cuando evalúas cómo estás llevando tu vida</p>
+<b>• Miedo: <b> <p>Aparece por distanciamiento, separación o pérdida del vínculo. También por desengaños, al sentirnos defraudados o al perder la esperanza, cuando fracasamos y cuando perdemos la autoestima y cuando perdemos a un ser querido. Es la sensación de angustia que se genera ante la percepción de una amenaza. Esta emoción siempre va a depender de nuestras experiencias y de los recursos que tengamos para evaluar si esa situación es amenazante en sí o no.</p>
+<b>• Tristeza: <b> <p>Es un estado anímico que ocurre por un acontecimiento desfavorable que suele manifestarse con signos exteriores como el llanto, pesimismo, melancolía, falta de ánimo, baja autoestima, en otros estados de insatisfacción</p>
+<b>• Enfado: <b> <p>Se encuentra en la sensación de hallarse amenazado de forma física, a nuestra autoestima o a nuestro amor propio, a nuestros límites o frustrado en conseguir un determinado objetivo. Esta emoción activa dos diferentes tipos de respuesta: la lucha o la huida.</p>
+<b>• Alegria: <b> <p>Es algo generado por algún hecho, puede durar unas horas, pero que no deja de ser específico en la línea de tiempo mientras que la felicidad es un estado de ánimo persistente en el tiempo, es una consecuencia del desarrollo de tu vida y de cómo eso te hace sentir cuando evalúas cómo estás llevando tu vida</p>
 
 ### <b>Como puede ayudarnos las emociones</b>
 
-<p>• A conocernos mejor.</p>
-<p>• Saber lo que necesitamos.</p>
-<p>• Gestionarlas y darme lo que necesito.</p>
-<p>• El conocimiento y control de emociones aumentarán nuestra autoestima.</p>
-<p>• Nos van a ayudar a saber si las cosas que hago en mi día a día me gustan de verdad, si el trabajo que realizo me llena o lo hago por rutina, etc.</p>
-<p>• Las emociones nos van a ayudar a ser más felices con nosotros mismos y con los que nos rodean.</p>
+> <p>• A conocernos mejor.</p>
+> <p>• Saber lo que necesitamos.</p>
+> <p>• Gestionarlas y darme lo que necesito.</p>
+> <p>• El conocimiento y control de emociones aumentarán nuestra autoestima.</p>
+> <p>• Nos van a ayudar a saber si las cosas que hago en mi día a día me gustan de verdad, si el trabajo que realizo me llena o lo hago por rutina, etc.</p>
+> <p>• Las emociones nos van a ayudar a ser más felices con nosotros mismos y con los que nos rodean.</p>
 
 ### <b>Emociones primarias y secundarias</b>
 
@@ -915,8 +912,8 @@ La manera en que las emociones y sentimientos de emoción influyen en nuestra to
 
 ### <b>Salud emocional</b>
 
-<p>Actualmente, el concepto de salud ha dejado de referirse exclusivamente al ámbito físico o biológico, y como expresa la OMS “La Salud Integral es el estado de bienestar físico, emocional y social de un individuo”. No es posible comprender el concepto de Salud, más aún el concepto de Salud Integral, sin considerar uno de sus componentes indispensable la Salud Emocional.
-Ante todo, este conocimiento acumulado, la evidencia, las certezas y las necesidades de nuestro tiempo, y teniendo en cuenta que estamos en un tiempo en el que cuidamos nuestro físico, nuestra alimentación, nuestro ocio ¿Por qué no destinar tiempo para desarrollar y entrenar nuestras habilidades emocionales?</p>
+<p>Actualmente, el concepto de salud ha dejado de referirse exclusivamente al ámbito físico o biológico, y como expresa la OMS “La Salud Integral es el estado de bienestar físico, emocional y social de un individuo”. No es posible comprender el concepto de Salud, más aún el concepto de Salud Integral, sin considerar uno de sus componentes indispensable la Salud Emocional.</p>
+<p>Ante todo, este conocimiento acumulado, la evidencia, las certezas y las necesidades de nuestro tiempo, y teniendo en cuenta que estamos en un tiempo en el que cuidamos nuestro físico, nuestra alimentación, nuestro ocio ¿Por qué no destinar tiempo para desarrollar y entrenar nuestras habilidades emocionales?</p>
 
 ### <b>Inteligencia emocional</b>
 
@@ -930,11 +927,11 @@ Ante todo, este conocimiento acumulado, la evidencia, las certezas y las necesid
 
 <b>Los 5 componentes de la inteligencia emocional</b>
 
-<p>1. Conciencia de uno mismo o autoconciencia emocional</p>
-<p>2. Autorregulación o autocontrol emocional</p>
-<p>3. Habilidades sociales o relaciones interpersonales</p>
-<p>4. Empatía o reconocimiento de las emociones de los demás</p>
-<p>5. Automotivación</p>
+> <p>1. Conciencia de uno mismo o autoconciencia emocional</p>
+> <p>2. Autorregulación o autocontrol emocional</p>
+> <p>3. Habilidades sociales o relaciones interpersonales</p>
+> <p>4. Empatía o reconocimiento de las emociones de los demás</p>
+> <p>5. Automotivación</p>
 
 ### <b>Colores</b>
 
