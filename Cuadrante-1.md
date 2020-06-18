@@ -7,28 +7,28 @@
 ## <b>Levantamiento de requisitos </b>
 <b>Actores:Usuario<b>
 ### <b>Requisitos funcionales</b>
-<p>oLos jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
-<p>oPreguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
-<p>oLas personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
-<p>oEstrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
-<p>oReporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
-<p>oTest del usuario después de registrarse para ver su estado de ánimo.</p>
-<p>oDiversas opciones de música para el usuario y que se sienta cómodo.</p>
-<p>oPreguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
-<p>oMensajes emergentes con recordatorios, tips y mensajes positivos.</p>
-<p>oTemporizador para realizar actividades y pausas activas colocados por el usuario.</p>
-<p>oSincronizar con otra aplicación para eventos importantes del usuario.</p>
+<p>o Los jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
+<p>o Preguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
+<p>o Las personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
+<p>o Estrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
+<p>o Reporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
+<p>o Test del usuario después de registrarse para ver su estado de ánimo.</p>
+<p>o Diversas opciones de música para el usuario y que se sienta cómodo.</p>
+<p>o Preguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
+<p>o Mensajes emergentes con recordatorios, tips y mensajes positivos.</p>
+<p>o Temporizador para realizar actividades y pausas activas colocados por el usuario.</p>
+<p>o Sincronizar con otra aplicación para eventos importantes del usuario.</p>
 
 ### <b>Requisitos no funcionales</b>
-<p>oAplicación dinámica y fácil de usar.</p>
-<p>oInterfaz del usuario con colores suaves y amigables.</p>
-<p>oTrato de la app al usuario que le resulte familiar.</p>
-<p>oBuena seguridad de los datos.</p>
-<p>oInterfaz con poco texto</p>
+<p>o Aplicación dinámica y fácil de usar.</p>
+<p>o Interfaz del usuario con colores suaves y amigables.</p>
+<p>o Trato de la app al usuario que le resulte familiar.</p>
+<p>o Buena seguridad de los datos.</p>
+<p>o Interfaz con poco texto</p>
 
 ### <b>Como se va a hacer</b>
-<p>oAprendizaje autónomo de la IA.</p>
-<p>oUsar base de datos para almacenar las respuestas del usuario.</p>
+<p>o Aprendizaje autónomo de la IA.</p>
+<p>o Usar base de datos para almacenar las respuestas del usuario.</p>
 
 ## <b>Diagrama de espina de pescado</b>
 
@@ -372,53 +372,54 @@
 </tr>
 
 <tr>
-  <td>*Jóvenes adultos
+  <td>* Jóvenes adultos
 Usuarios interesados en conocer cómo mejorar su inteligencia emocional
-*Instituciones educativas/Empresas
+* Instituciones educativas/Empresas
 Clientes que buscan mejorar el desempeño emocional de sus miembros
-*Profesores/Asesores
+* Profesores/Asesores
 Interesados que brindan asesorías a desarrolladores
-*Campo de la salud
+* Campo de la salud
 Cliente interesado en mejorar el conocimiento de las emociones en sus miembros y afiliados
 </td>
-  <td>*Crear espacios con una mejor convivencia entre los individuos.
-*Mejorar el control de los usuarios sobre las emociones y sus impulsos.
-*Ayudar a que los usuarios expresen sus emociones de manera asertiva 
+  <td>* Crear espacios con una mejor convivencia entre los individuos.
+* Mejorar el control de los usuarios sobre las emociones y sus impulsos.
+* Ayudar a que los usuarios expresen sus emociones de manera asertiva 
 </td>
-  <td>*Una interfaz agradable y calmada para el usuario
-*Permitir al usuario escoger entre diversas estrategias para liberar sus emociones
-*El usuario tiene la posibilidad de escoger música relajante
-*Dar ánimos al usuario a través de mensajes positivos en cualquier momento del día
+  <td>* Una interfaz agradable y calmada para el usuario
+* Permitir al usuario escoger entre diversas estrategias para liberar sus emociones
+* El usuario tiene la posibilidad de escoger música relajante
+* Dar ánimos al usuario a través de mensajes positivos en cualquier momento del día
 </td>
-  <td>*Es lúdico y didáctico
-*Ayudar a las personas a que realicen actividades para expresar sus emociones
-*Hacer que el individuo desarrolle una mejor forma de relacionarse con los demás al entender sus emociones
-*El aplicativo da un trato familiar al usuario.
+  <td>* Es lúdico y didáctico
+* Ayudar a las personas a que realicen actividades para expresar sus emociones
+* Hacer que el individuo desarrolle una mejor forma de relacionarse con los demás al entender sus emociones
+* El aplicativo da un trato familiar al usuario.
 </td>
 </tr>
 </table>
 
 ## <b>Encuesta</b>
 
-### <b>•Link para usuarios</b>
+### <b>• Link para usuarios</b>
 https://docs.google.com/forms/d/e/1FAIpQLSdDqNo6tCePOjowh-szc81voeyR-iZf6MUSesiQfTxrLw1G5g/viewform
 
-### <b>•Preguntas para psicólogos</b>
+### <b>• Preguntas para psicólogos</b>
 
 https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edit
 
-<p>1.¿Qué influencia tienen los colores en las personas y sus actitudes?</p>
-<p>2.¿Importa el entorno en que la persona se encuentre para el desarrollo de sus emociones?</p>
-<p>3.¿Qué actividades benefician el desarrollo y aprendizaje de las emociones propias?</p>
-<p>4.¿Cómo puede influenciar la música en nuestra mente y las emociones?</p>
-<p>5.¿Crees necesario o útil un programa para el control de tus emociones?</p>
-<p>6.¿Qué tan eficiente es la inteligencia creativa en ayudar a liberar emociones</p>
-<p>7.¿Qué actividades ayudan al control y liberación de emociones?</p>
-<p>8.¿Qué música se recomienda para tranquilizar a una persona?</p>
-<p>9.Usted como profesional del área de psicología, ¿Cómo considera que es su manejo de las emociones y su integridad en el ser haciendo uso de la inteligencia emocional?</p>
-<p>10.¿Tiene alguna influencia en el control de emociones el hecho de tener mascotas?</p>
-<p>11.¿Qué es más importante? ¿la inteligencia o el manejo de las emociones?</p>
-<p>12.¿Qué exigen más en los trabajos actuales? ¿control de las emociones o ser inteligente?</p>
+<p>1. ¿Qué influencia tienen los colores en las personas y sus actitudes?</p>
+<p>2. ¿Importa el entorno en que la persona se encuentre para el desarrollo de sus emociones?</p>
+<p>3. ¿Qué actividades benefician el desarrollo y aprendizaje de las emociones propias?</p>
+<p>4. ¿Cómo puede influenciar la música en nuestra mente y las emociones?</p>
+<p>5. ¿Crees necesario o útil un programa para el control de tus emociones?</p>
+<p>6. ¿Qué tan eficiente es la inteligencia creativa en ayudar a liberar emociones</p>
+<p>7. ¿Qué actividades ayudan al control y liberación de emociones?</p>
+<p>8. ¿Qué música se recomienda para tranquilizar a una persona?</p>
+<p>9. Usted como profesional del área de psicología, ¿Cómo considera que es su manejo de las emociones y su integridad en 
+      el ser haciendo uso de la inteligencia emocional?</p>
+<p>10. ¿Tiene alguna influencia en el control de emociones el hecho de tener mascotas?</p>
+<p>11. ¿Qué es más importante? ¿la inteligencia o el manejo de las emociones?</p>
+<p>12. ¿Qué exigen más en los trabajos actuales? ¿control de las emociones o ser inteligente?</p>
 
 ## <b>Estadísticas y validación con usuarios </b>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta1.png)
@@ -459,25 +460,25 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 
 ## <b>Casos de uso</b>
 
-### <b>•Actores</b>
+### <b>• Actores</b>
 
-<p>oUsuarios registrados </p>
-<p>oUsuarios no registrados</p>
-<p>oAdministrador</p>
-<p>oSistema</p>
+<p>o Usuarios registrados </p>
+<p>o Usuarios no registrados</p>
+<p>o Administrador</p>
+<p>o Sistema</p>
 
-### <b>•Casos de uso</b>
-<p>oVer página principal </p>
-<p>oRealizar registro </p>
-<p>oRealizar Log in</p>
-<p>oResponder encuesta inicial </p>
-<p>oResponder las preguntas diarias </p>
-<p>oRealizar actividades interactivas </p>
-<p>oIr a otra sección </p>
-<p>oVer Tips/mensajes positivos</p>
-<p>oVer reporte semanal</p>
-<p>oProgramar temporizador</p>
-<p>oResponder encuesta evaluando sistema</p>
+### <b>• Casos de uso</b>
+> <p>o Ver página principal </p>
+> <p>o Realizar registro </p>
+> <p>o Realizar Log in</p>
+> <p>o Responder encuesta inicial </p>
+> <p>o Responder las preguntas diarias </p>
+> <p>o Realizar actividades interactivas </p>
+> <p>o Ir a otra sección </p>
+> <p>o Ver Tips/mensajes positivos</p>
+> <p>o Ver reporte semanal</p>
+> <p>o Programar temporizador</p>
+> <p>o Responder encuesta evaluando sistema</p>
 
 ### <b>Diagrama casos de uso</b>
 
@@ -495,27 +496,28 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1.El usuario/administrador pone la dirección/da clic al hipervínculo de la página y llega a la pantalla principal</p>
-<p>2.En la página principal puede observar la información acerca de la inteligencia emocional, el objetivo del proyecto, la información de sus desarrolladores y el botón para registrarse y log in</p>
-<p>3.Puede dar clic al botón registrarse para llenar el formulario de registro y luego ingresar con su cuenta</p>
+  <td><p>1. El usuario/administrador pone la dirección/da clic al hipervínculo de la página y llega a la pantalla principal</p>
+<p>2. En la página principal puede observar la información acerca de la inteligencia emocional, el objetivo del proyecto, 
+      la información de sus desarrolladores y el botón para registrarse y log in</p>
+<p>3. Puede dar clic al botón registrarse para llenar el formulario de registro y luego ingresar con su cuenta</p>
 </td>
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>•Usuario no registrado</p>
-<p>•Usuario registrado</p>
-<p>•Administrador</p></td>
+  <td><p>• Usuario no registrado</p>
+<p>• Usuario registrado</p>
+<p>• Administrador</p></td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1.a.Cancela la carga de la página y no entra</p>
+  <td><p>1. a. Cancela la carga de la página y no entra</p>
 <p> b. El hipervínculo no funciona/no le da</p>
-<p>3.a. En caso de ya estar registrado, da clic al botón ingresar y pone su usuario y contraseña</p>
+<p>3. a. En caso de ya estar registrado, da clic al botón ingresar y pone su usuario y contraseña</p>
 <p>   b. No completa el registro con éxito por no ingresar los datos completos/le falta un espacio o fallo del servidor</p></td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>•Tener internet y un explorador</td>
+  <td>• Tener internet y un explorador</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -535,29 +537,29 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1.Dar clic al botón registrarse</p>
-<p>2.Rellenar todos los campos pedidos en el formulario</p>
-<p>3.Ver ventana emergente con mensaje de verificación</p>
-<p>4.Dar aceptar en la ventana emergente</p>
-<p>5.Guardar registro con éxito</p>
+  <td><p>1. Dar clic al botón registrarse</p>
+<p>2. Rellenar todos los campos pedidos en el formulario</p>
+<p>3. Ver ventana emergente con mensaje de verificación</p>
+<p>4. Dar aceptar en la ventana emergente</p>
+<p>5. Guardar registro con éxito</p>
 </td>
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>•Usuario no registrado</p>
-<p>•Administrador</p></td>
+  <td><p>• Usuario no registrado</p>
+<p>• Administrador</p></td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1.a. No ingresar al formulario de registro</p>
-<p>2.a No relleno todos los campos pedidos</p>
-<p>4.a. Cancelar el mensaje de verificación</p>
-<p>5.a. Fallo en el registro</p></td>
+  <td><p>1. a. No ingresar al formulario de registro</p>
+<p>2. a. No relleno todos los campos pedidos</p>
+<p>4. a. Cancelar el mensaje de verificación</p>
+<p>5. a. Fallo en el registro</p></td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>•Haber ingresado a la pagina</td>
-  <td>•Haber ingresado al formulario de registro</td>
+  <td>• Haber ingresado a la pagina</td>
+  <td>• Haber ingresado al formulario de registro</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -577,27 +579,27 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1.Haberse registrado correctamente</p>
-<p>2.Ver la encuesta luego del registro</p>
-<p>3.Rellenar todos los campos pedidos por la encuesta</p>
-<p>4.	Enviar encuesta correctamente</p>
+  <td><p>1. Haberse registrado correctamente</p>
+<p>2. Ver la encuesta luego del registro</p>
+<p>3. Rellenar todos los campos pedidos por la encuesta</p>
+<p>4. Enviar encuesta correctamente</p>
 </td>
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>•Usuario registrado</p>
+  <td><p>• Usuario registrado</p>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>2.a. Falla del sistema haciendo que no aparezca la encuesta</p>
-<p>3.a. No haber rellenado todo lo solicitado</p>
+  <td><p>2. a. Falla del sistema haciendo que no aparezca la encuesta</p>
+<p>3. a. No haber rellenado todo lo solicitado</p>
 <p>   b. Haber rellenado algún campo mal</p>
-<p>4.a. Error al enviarse</p>
-<p>   a. Reenviar</p></td>
+<p>4. a. Error al enviarse</p>
+<p>   b. Reenviar</p></td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>•Haberse registrado correctamente</td>
+  <td>• Haberse registrado correctamente</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -617,26 +619,26 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1.Ingresar con usuario y contraseña</p>
-<p>2.Ir a la sección de actividades</p>
-<p>3.Escoger el tipo de actividad que le gustaría realizar/que se le fue sugerida</p>
-<p>4.Realizar la actividad</p>
+  <td><p>1. Ingresar con usuario y contraseña</p>
+<p>2. Ir a la sección de actividades</p>
+<p>3. Escoger el tipo de actividad que le gustaría realizar/que se le fue sugerida</p>
+<p>4. Realizar la actividad</p>
 </td>
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>•Usuario registrado</p>
-<p>•Sistema</p>
+  <td><p>• Usuario registrado</p>
+<p>• Sistema</p>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1.a.Ingreso fallido</p>
-<p>3.a Al escoger la actividad lo lleva a la que no es por fallo del sistema</p>
+  <td><p>1. a. Ingreso fallido</p>
+<p>3. a. Al escoger la actividad lo lleva a la que no es por fallo del sistema</p>
 <p>   b. El usuario se retracta y desea escoger otra actividad</p>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>•Iniciar sesión</td>
+  <td>• Iniciar sesión</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -656,27 +658,27 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1.Inicia sesión</p>
-<p>2.Va a la pantalla de reporte</p>
-<p>3.Ve las estadísticas según la información recolectada por el sistema</p>
+  <td><p>1. Inicia sesión</p>
+<p>2. Va a la pantalla de reporte</p>
+<p>3. Ve las estadísticas según la información recolectada por el sistema</p>
 </td>
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>•Usuario registrado</p>
-<p>•Usuario registrado</p>
-<p>•Administrador</p>
-<p>•Sistema</p></td>
+  <td><p>• Usuario registrado</p>
+<p>• Usuario registrado</p>
+<p>• Administrador</p>
+<p>• Sistema</p></td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1.a.Error al iniciar sesión</p>
-<p>3.a. No ve estadísticas porque no lleva lo suficiente usando la plataforma</p>
+  <td><p>1. a. Error al iniciar sesión</p>
+<p>3. a. No ve estadísticas porque no lleva lo suficiente usando la plataforma</p>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>•Iniciar sesión</td>
-  <td>•Llevar mínimo una semana usando el sistema</td>
+  <td>• Iniciar sesión</td>
+  <td>• Llevar mínimo una semana usando el sistema</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
@@ -689,56 +691,56 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 
 ## <b>Especificación de requisitos</b>
 
-### <b>•Especificación historias de usuario</b>
+### <b>• Especificación historias de usuario</b>
 
-<p>1.Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
-<p>2.Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
-<p>3.Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
-<p>4.Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
-<p>5.Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
-<p>6.Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
-<p>7.Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
+<p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
+<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
+<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
+<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
+<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
+<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
 
-### <b>•Criterios de aceptación</b>
+### <b>• Criterios de aceptación</b>
 
-<p>1. *Verificar que si este registrado y haya iniciado sesión</p>
-<p>*Comprobar la salida de audio del dispositivo</p>
-<p>*Tener conexión a internet</p>
+<p>1. * Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Comprobar la salida de audio del dispositivo</p>
+<p>* Tener conexión a internet</p>
 
-<p>2. *Verificar que si este registrado y haya iniciado sesión</p>
-<p>*Tener conexión a internet</p>
-<p>*Escoger la estrategia que desea ver/hacer</p>
+<p>2. * Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Escoger la estrategia que desea ver/hacer</p>
 
-<p>3.*Verificar que si este registrado y haya iniciado sesión</p>
-<p>*Tener conexión a internet</p>
-<p>*Haber estado mínimamente una semana usando el aplicativo</p>
-<p>*Haber respondido las preguntas diarias</p>
-<p>*Haber empezado/realizado como mínimo una actividad</p>
+<p>3.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Haber estado mínimamente una semana usando el aplicativo</p>
+<p>* Haber respondido las preguntas diarias</p>
+<p>* Haber empezado/realizado como mínimo una actividad</p>
 
-<p>4.*Verificar que si este registrado y haya iniciado sesión</p>
-<p>*Tener conexión a internet</p>
-<p>*Tener registro de la hora en que entro el usuario</p>
-<p>*El usuario debe colocar cuanto durara el tiempo de trabajo y cuanto las pausas activas</p>
+<p>4.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Tener registro de la hora en que entro el usuario</p>
+<p>* El usuario debe colocar cuanto durara el tiempo de trabajo y cuanto las pausas activas</p>
 
-<p>5.*Verificar que si este registrado y haya iniciado sesión</p>
-<p>*Tener conexión a internet</p>
-<p>*Estar registrado o registrarse con la cuenta del correo</p>
-<p>*Tener cuenta de correo</p>
+<p>5.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Estar registrado o registrarse con la cuenta del correo</p>
+<p>* Tener cuenta de correo</p>
 
-<p>6.*Registrarse</p>
-<p>*Leer la encuesta con detenimiento</p>
-<p>*Responder la encuesta</p>
-<p>*Guardar encuesta</p>
+<p>6.* Registrarse</p>
+<p>* Leer la encuesta con detenimiento</p>
+<p>* Responder la encuesta</p>
+<p>* Guardar encuesta</p>
 
-<p>7.*Iniciar sesión </p>
-<p>*Responder sinceramente cuál es su estado de animo </p>
-<p>*Guardar la respuesta para reporte semanal</p>
+<p>7.* Iniciar sesión </p>
+<p>* Responder sinceramente cuál es su estado de animo </p>
+<p>* Guardar la respuesta para reporte semanal</p>
 
-### <b>•Documentar pruebas de aceptación</b>
+### <b>• Documentar pruebas de aceptación</b>
 
-<p>1.Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
+<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
 
-<b>•Escenario 1</b>
+<b>• Escenario 1</b>
 
 <p>Dado que el usuario tiene internet </p>
 <p>E inicio sesión</p>
@@ -747,7 +749,7 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <p>Y la canción que desea</p>
 <p>Y podrá escuchar música mientras este en el aplicativo</p>
 
-<b>•Escenario 2</b>
+<b>• Escenario 2</b>
 
 <p>Dado que el usuario tenga internet</p>
 <p>E inicio sesión </p>
@@ -756,18 +758,18 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <p>Entonces se reproducirá la canción </p>
 <p>Y no se escuchará</p>
 
-<p>2.Como usuario quiero diversas estrategias lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
+<p>2. Como usuario quiero diversas estrategias lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
 
-<b>•Escenario 1</b><
+<b>• Escenario 1</b><
 
 <p>Dado que haya iniciado sesión</p>
 <p>Cuando haya escogido la actividad que quiere realizar</p>
 <p>Cuando haya escogido la actividad que quiere realizar</p>
 <p>Y hacerla </p>
 
-<p>3.Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
+<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
 
-<b>•Escenario 1</b>
+<b>• Escenario 1</b>
 
 <p>Dado que haya iniciado sesión </p>
 <p>Y haya usado el aplicativo como mínimo una semana</p>
@@ -776,40 +778,40 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <p>Cuando vaya a la sección de progreso</p>
 <p>Entonces podrá ver sus estadísticas de uso y progreso</p>
 
-<b>•Escenario 2</b>
+<b>• Escenario 2</b>
 
 <p>Dado que haya iniciado sesión </p>
 <p>Cuando vaya a la sección de progreso</p>
 <p>Entonces no podrá ver sus estadísticas de uso y progreso</p>
 
-<p>4.Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
+<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
 
-<b>•Escenario 1</b>
+<b>• Escenario 1</b>
 
 <p>Dado que inicio sesión </p>
 <p>Cuando vaya al apartado del temporizador</p>
 <p>Entonces podrá indicar su tiempo de trabajo y el tiempo de pausa activa</p>
 <p>Y tendrá una alarma/notificación según el tiempo indicado</p>
 
-<p>5.Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
+<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
 
-<b>•Escenario 1</b>
+<b>• Escenario 1</b>
 
 <p>Dado que no se ha registrado</p>
 <p>Cuando vaya al formulario de registro</p>
 <p>Entonces podrá ingresar con su correo electrónico</p>
 <p>Y sincronizar la cuenta con este</p>
 
-<b>•Escenario 2</b>
+<b>• Escenario 2</b>
 
 <p>Dado que ya se registro</p>
 <p>Cuando inicie sesión</p>
 <p>Entonces podrá ir a la sección configuración</p>
 <p>Y sincronizar con el correo electrónico </p>
 
-<p>6.Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
+<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
 
-<b>•Escenario 1</b>
+<b>• Escenario 1</b>
 
 <p>Dado que ya se registro</p>
 <p>Y lo hizo exitosamente</p>
@@ -817,23 +819,23 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <p>Entonces podrá contestar una encuesta de información básica</p>
 <p>Y será sincero al responder</p>
 
-<b>•Escenario 2</b>
+<b>• Escenario 2</b>
 
 <p>Dado que se registró exitosamente</p>
 <p>Cuando conteste la encuesta de forma errónea</p>
 <p>Entonces deberá corregirla</p>
 <p>Y enviarla </p>
 
-<p>7.Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
 
-<b>•Escenario 1</b>
+<b>• Escenario 1</b>
 
 <p>Dado que inicio sesión </p>
 <p>Cuando este navegando por el aplicativo</p>
 <p>Entonces podrá responder cuál es su estado de ánimo actual</p>
 <p>Y enviarlo para tenerse en cuenta en el reporte semanal</p>
 
-<b>•Escenario 2</b>
+<b>• Escenario 2</b>
 
 <p>Dado que inicio sesión </p>
 <p>Cuando este navegando por el aplicativo podrá responder cuál es su estado de animo</p>
@@ -859,27 +861,27 @@ Paul Ekman, fue un psicólogo que estudio las emociones básicas y expresiones q
 
 <p>Todos son patrones de respuesta emocional que nuestro cuerpo genera y llevan consigo información para satisfacer nuestras necesidades. Es decir, que sea lo que sea, son reacciones que produce nuestro cuerpo y con ellas nos informa de lo que diferentes situaciones suponen o significan para nosotros.</p>
 
-<p>•Las sensaciones dependen más de cómo nuestros 5 sentidos reaccionan ante variaciones que se producen en nuestro entorno.</p>
-<p>•Las emociones se refieren más a estados afectivos o reacciones ante el ambiente acompañadas de cambios orgánicos influidos por la experiencia.</p>
-<p>•Los sentimientos se refieren más a conceptos globales de cómo nos vemos a nosotros mismos y a nuestra vivencia corporal sentida.</p>
+<p>• Las sensaciones dependen más de cómo nuestros 5 sentidos reaccionan ante variaciones que se producen en nuestro entorno.</p>
+<p>• Las emociones se refieren más a estados afectivos o reacciones ante el ambiente acompañadas de cambios orgánicos influidos por la experiencia.</p>
+<p>• Los sentimientos se refieren más a conceptos globales de cómo nos vemos a nosotros mismos y a nuestra vivencia corporal sentida.</p>
 
 <p>Las emociones son reacciones neurofisiológicas desencadenadas por un estímulo interno o externo mientras que el sentimiento es la autopercepción de una emoción, es la expresión subjetiva de las emociones. Las emociones y sentimientos “marcan” las distintas opciones en nuestra toma de decisiones. 
 La manera en que las emociones y sentimientos de emoción influyen en nuestra toma de decisiones se produce a través de los marcadores somáticos. 
 </p>
 
-<b>•Miedo:<b> <p>Aparece por distanciamiento, separación o pérdida del vínculo. También por desengaños, al sentirnos defraudados o al perder la esperanza, cuando fracasamos y cuando perdemos la autoestima y cuando perdemos a un ser querido. Es la sensación de angustia que se genera ante la percepción de una amenaza. Esta emoción siempre va a depender de nuestras experiencias y de los recursos que tengamos para evaluar si esa situación es amenazante en sí o no.</p>
-<b>•Tristeza<b> <p>Es un estado anímico que ocurre por un acontecimiento desfavorable que suele manifestarse con signos exteriores como el llanto, pesimismo, melancolía, falta de ánimo, baja autoestima, en otros estados de insatisfacción</p>
-<b>•Enfado<b> <p>Se encuentra en la sensación de hallarse amenazado de forma física, a nuestra autoestima o a nuestro amor propio, a nuestros límites o frustrado en conseguir un determinado objetivo. Esta emoción activa dos diferentes tipos de respuesta: la lucha o la huida.</p>
-<b>•Alegria<b> <p>Es algo generado por algún hecho, puede durar unas horas, pero que no deja de ser específico en la línea de tiempo mientras que la felicidad es un estado de ánimo persistente en el tiempo, es una consecuencia del desarrollo de tu vida y de cómo eso te hace sentir cuando evalúas cómo estás llevando tu vida</p>
+<b>• Miedo:<b> <p>Aparece por distanciamiento, separación o pérdida del vínculo. También por desengaños, al sentirnos defraudados o al perder la esperanza, cuando fracasamos y cuando perdemos la autoestima y cuando perdemos a un ser querido. Es la sensación de angustia que se genera ante la percepción de una amenaza. Esta emoción siempre va a depender de nuestras experiencias y de los recursos que tengamos para evaluar si esa situación es amenazante en sí o no.</p>
+<b>• Tristeza<b> <p>Es un estado anímico que ocurre por un acontecimiento desfavorable que suele manifestarse con signos exteriores como el llanto, pesimismo, melancolía, falta de ánimo, baja autoestima, en otros estados de insatisfacción</p>
+<b>• Enfado<b> <p>Se encuentra en la sensación de hallarse amenazado de forma física, a nuestra autoestima o a nuestro amor propio, a nuestros límites o frustrado en conseguir un determinado objetivo. Esta emoción activa dos diferentes tipos de respuesta: la lucha o la huida.</p>
+<b>• Alegria<b> <p>Es algo generado por algún hecho, puede durar unas horas, pero que no deja de ser específico en la línea de tiempo mientras que la felicidad es un estado de ánimo persistente en el tiempo, es una consecuencia del desarrollo de tu vida y de cómo eso te hace sentir cuando evalúas cómo estás llevando tu vida</p>
 
 ### <b>Como puede ayudarnos las emociones</b>
 
-<p>•A conocernos mejor.</p>
-<p>•Saber lo que necesitamos.</p>
-<p>•Gestionarlas y darme lo que necesito.</p>
-<p>•El conocimiento y control de emociones aumentarán nuestra autoestima.</p>
-<p>•Nos van a ayudar a saber si las cosas que hago en mi día a día me gustan de verdad, si el trabajo que realizo me llena o lo hago por rutina, etc.</p>
-<p>•Las emociones nos van a ayudar a ser más felices con nosotros mismos y con los que nos rodean.</p>
+<p>• A conocernos mejor.</p>
+<p>• Saber lo que necesitamos.</p>
+<p>• Gestionarlas y darme lo que necesito.</p>
+<p>• El conocimiento y control de emociones aumentarán nuestra autoestima.</p>
+<p>• Nos van a ayudar a saber si las cosas que hago en mi día a día me gustan de verdad, si el trabajo que realizo me llena o lo hago por rutina, etc.</p>
+<p>• Las emociones nos van a ayudar a ser más felices con nosotros mismos y con los que nos rodean.</p>
 
 ### <b>Emociones primarias y secundarias</b>
 
@@ -887,25 +889,25 @@ La manera en que las emociones y sentimientos de emoción influyen en nuestra to
 
 <p>Son las emociones básicas, las que sentimos en el fondo y las que definen verdaderamente lo que sentimos y dentro de estas están las saludables o no saludables. Estas son dadas ante situaciones del momento y pide cubrir una necesidad que estas traen, como:</p>
 
-<p>oEl enfado te dice que tus límites han sido sobrepasados o que no te están dando lo que solicitas. Debes establecer y proteger tus límites.</p>
-<p>oLa tristeza te dice que has perdido algo importante o que tu necesidad de amor y afecto no está atendida. Para llorar o refugiarte.</p>
-<p>oEl miedo te dice que estás en peligro o que no estás seguro. Para huir o atacar.</p>
-<p>oLa sorpresa que existe algo nuevo, que merece la pena investigar. Para indagar en lo ocurrido.</p>
-<p>oEl asco te dice que lo que estás experimentando es malo para ti. Para expulsar.</p>
-<p>oLa alegría que has alcanzado una meta o que ha ocurrido algo beneficioso para ti. Para disfrutar lo ocurrido.</p>
+<p>o El enfado te dice que tus límites han sido sobrepasados o que no te están dando lo que solicitas. Debes establecer y proteger tus límites.</p>
+<p>o La tristeza te dice que has perdido algo importante o que tu necesidad de amor y afecto no está atendida. Para llorar o refugiarte.</p>
+<p>o El miedo te dice que estás en peligro o que no estás seguro. Para huir o atacar.</p>
+<p>o La sorpresa que existe algo nuevo, que merece la pena investigar. Para indagar en lo ocurrido.</p>
+<p>o El asco te dice que lo que estás experimentando es malo para ti. Para expulsar.</p>
+<p>o La alegría que has alcanzado una meta o que ha ocurrido algo beneficioso para ti. Para disfrutar lo ocurrido.</p>
 
 <p>Las no saludables responden a malestares crónicos establecidos durante años que siguen siendo primarias, pero no se gestionaron bien y se han quedado latentes. Algunos ejemplos de estas son: </p>
 
-<p>oLa sensación de ser víctima</p>
-<p>oSentirte que no existes, que estás solo, que no vales nada</p>
-<p>oLa gran sensación de humillación o esa recurrente sensación de devastación al recibir una crítica.</p>
-<p>oUna sensación central de vergüenza, de inseguridad, de falta de valía o de no sentirse amado o merecedor de amor que parece que siempre está ahí. </p>
+<p>o La sensación de ser víctima</p>
+<p>o Sentirte que no existes, que estás solo, que no vales nada</p>
+<p>o La gran sensación de humillación o esa recurrente sensación de devastación al recibir una crítica.</p>
+<p>o Una sensación central de vergüenza, de inseguridad, de falta de valía o de no sentirse amado o merecedor de amor que parece que siempre está ahí. </p>
 
 <p>Para decidir si la emoción primaria es saludable o no, tenemos que preguntarnos:</p>
 
-<p>•¿Esto que estoy sintiendo es una respuesta a otras experiencias pasadas, en vez de ser, principalmente, una respuesta a lo que está ocurriendo en este momento?</p>
-<p>•¿Existe un patrón de sentimiento de malestar recurrente?</p>
-<p>•¿Es un sentimiento familiar de estar atascado?</p>
+<p>• ¿Esto que estoy sintiendo es una respuesta a otras experiencias pasadas, en vez de ser, principalmente, una respuesta a lo que está ocurriendo en este momento?</p>
+<p>• ¿Existe un patrón de sentimiento de malestar recurrente?</p>
+<p>• ¿Es un sentimiento familiar de estar atascado?</p>
 
 <b>Secundarias</b>
 
@@ -916,21 +918,23 @@ La manera en que las emociones y sentimientos de emoción influyen en nuestra to
 <p>Actualmente, el concepto de salud ha dejado de referirse exclusivamente al ámbito físico o biológico, y como expresa la OMS “La Salud Integral es el estado de bienestar físico, emocional y social de un individuo”. No es posible comprender el concepto de Salud, más aún el concepto de Salud Integral, sin considerar uno de sus componentes indispensable la Salud Emocional.
 Ante todo, este conocimiento acumulado, la evidencia, las certezas y las necesidades de nuestro tiempo, y teniendo en cuenta que estamos en un tiempo en el que cuidamos nuestro físico, nuestra alimentación, nuestro ocio ¿Por qué no destinar tiempo para desarrollar y entrenar nuestras habilidades emocionales?</p>
 
-### <b>Inteligencia emocionalSignifica ser consciente de las emociones que se hallan tras nuestro comportamiento, así como su impacto en las demás personas, además de aprender cómo manejar esas emociones, tanto nuestras como los otros, especialmente cuando estamos bajo presión
-Los expertos coinciden en que este tipo de inteligencia juega un papel vital en el éxito tanto personal como profesional, siendo incluso más importante que el cociente intelectual. En cualquier caso, la Inteligencia Emocional parece estar vinculada a todo, desde la toma de decisiones para el rendimiento académico.</b>
+### <b>Inteligencia emocional</b>
+
+<p>Significa ser consciente de las emociones que se hallan tras nuestro comportamiento, así como su impacto en las demás personas, además de aprender cómo manejar esas emociones, tanto nuestras como los otros, especialmente cuando estamos bajo presión.</p>
+<p>Los expertos coinciden en que este tipo de inteligencia juega un papel vital en el éxito tanto personal como profesional, siendo incluso más importante que el cociente intelectual. En cualquier caso, la Inteligencia Emocional parece estar vinculada a todo, desde la toma de decisiones para el rendimiento académico.</p>
 
 <b>Origen</b>
 
-<p>Peter Salovey y John D. Mayer fueron los principales investigadores de la Inteligencia Emocional en 1990. En su influyente artículo “Inteligencia Emocional”, la definen como “el subconjunto de la inteligencia social que implica la capacidad de monitorizar los sentimientos y emociones propios y de los demás, de discriminar entre ellos y utilizar esta información para guiar el pensamiento de uno y acciones” (1990).
-Salovey y Mayer propusieron un modelo que identifica cuatro factores diferentes de la Inteligencia Emocional y que son: la percepción emocional, la capacidad de razonar usando las emociones, la capacidad de comprender las emociones y la capacidad de manejar las emociones.</p>
+<p>Peter Salovey y John D. Mayer fueron los principales investigadores de la Inteligencia Emocional en 1990. En su influyente artículo “Inteligencia Emocional”, la definen como “el subconjunto de la inteligencia social que implica la capacidad de monitorizar los sentimientos y emociones propios y de los demás, de discriminar entre ellos y utilizar esta información para guiar el pensamiento de uno y acciones” (1990).</p>
+<p>Salovey y Mayer propusieron un modelo que identifica cuatro factores diferentes de la Inteligencia Emocional y que son: la percepción emocional, la capacidad de razonar usando las emociones, la capacidad de comprender las emociones y la capacidad de manejar las emociones.</p>
 
 <b>Los 5 componentes de la inteligencia emocional</b>
 
-<p>1.Conciencia de uno mismo o autoconciencia emocional</p>
-<p>2.Autorregulación o autocontrol emocional</p>
-<p>3.Habilidades sociales o relaciones interpersonales</p>
-<p>4.Empatía o reconocimiento de las emociones de los demás</p>
-<p>5.Automotivación</p>
+<p>1. Conciencia de uno mismo o autoconciencia emocional</p>
+<p>2. Autorregulación o autocontrol emocional</p>
+<p>3. Habilidades sociales o relaciones interpersonales</p>
+<p>4. Empatía o reconocimiento de las emociones de los demás</p>
+<p>5. Automotivación</p>
 
 ### <b>Colores</b>
 
@@ -938,29 +942,29 @@ Salovey y Mayer propusieron un modelo que identifica cuatro factores diferentes 
 
 <b>Psicología de los colores</b>
 
-<p>Nuestros ojos por sí solos no pueden ver; en el cerebro hay un área específica para la visión (lóbulo occipital). Pero, ésta no es la única región del cerebro que está involucrada en los procesos de la visión, pues desde la corteza occipital se manda información a otras partes, como el lóbulo frontal o el tálamo. Es por eso por lo que el color es capaz de estimular o crear alegría o tristeza.
-Aunque la percepción del color es un proceso individual y subjetivo, los factores culturales también influyen en cómo el color nos afecta.</p>
+<p>Nuestros ojos por sí solos no pueden ver; en el cerebro hay un área específica para la visión (lóbulo occipital). Pero, ésta no es la única región del cerebro que está involucrada en los procesos de la visión, pues desde la corteza occipital se manda información a otras partes, como el lóbulo frontal o el tálamo. Es por eso por lo que el color es capaz de estimular o crear alegría o tristeza.</p>
+<p>Aunque la percepción del color es un proceso individual y subjetivo, los factores culturales también influyen en cómo el color nos afecta.</p>
 
 <b>¿Cómo afectan los colores a nivel emocional?</b>
 
-<p><b>•Azul:</b> Es un color que inspira tranquilidad y es relajante. Da una sensación de frescura y calma y se asocia al cielo y del agua. Es sinónimo de pureza, libertad, armonía, fidelidad, seriedad, seguridad, sinceridad y lealtad. Pero mucho de este da tristeza, melancolía, depresión y fatiga.</p>
-<p><b>•Verde:</b> Representa la naturaleza, humanidad, esperanza, fecundidad, equilibrio, ayuda a sentirse tranquilo y sereno. A nivel emocional es el color del equilibrio, de la esperanza y el crecimiento. En cultura occidental, también representa dinero y seguridad financiera. Ahora bien, también tiene su lado negativo, y es que es el color del veneno, de los celos y de lo demoníaco. Este color se usa como sedante y en casos de insomnio, fatiga, jaquecas y excitabilidad nerviosa. Pero también puede significar locura</p>
-<p><b>•Violeta:</b> El violeta se ha asociado a la realeza, intuición y espiritualidad. Ha sido muy empleado en pintura para dar la sensación de elegancia. Los tonos más claros del violeta evocan la primavera y el romance y los oscuros atraen el misterio, e incluso pueden simbolizar la creatividad. Los individuos que usan una vestimenta de este color suelen proyectar que son personas empáticas y afectivas, con tendencias artísticas y creativas. Disminuye angustia, fobia y miedo</p>
-<p><b>•Rojo:</b> El rojo está relacionado con el apetito, pero también de la dominancia, indica pasión, sexualidad, ímpetu, fuego y sangre. Con este color es posible irse a los dos extremos: al del amor y al de guerra. Las tonalidades más claras van a los aspectos energéticos del rojo, incluyendo la juventud, mientras que las más oscuras se asocian al poder. Se asocia a personas extrovertidas e impulsivas; además, puede ejercer influencia en el estado de ánimo de forma positiva para enfrentar miedos y mostrar seguridad</p>
-<p><b>•Rosa:</b> Se asocia a lo femenino, pero también a la amistad, al amor puro o a la delicadeza. Es un color que inspira calma, relaja y es romántico. También se asocia al azúcar y se utiliza para dar una sensación dulce y es un color que se relaciona con la infancia.</p>
-<p><b>•Blanco:</b> Es el color de la relajación e inspira pureza, paz, inocencia y la limpieza. Es un color que se puede emplear para la tranquilidad, la serenidad y purifica la mente.</p>
-<p><b>•Negro:</b> Transmite elegancia sobriedad y formalidad. Puede parecer distante y tiene asociados elementos negativos, porque es el color de la muerte y la destrucción. También despierta emociones negativas, como desesperación, tristeza, melancolía, infelicidad o irritabilidad. Es el color de lo misterioso y lo oculto.</p>
-<p><b>•Gris:</b> Se considera un color neutro, que tiene al equilibrio, orden, respeto y elegancia. También se asocia a la mediocridad o la decrepitud. El gris claro da paz, tenacidad y tranquilidad.</p>
+<p><b>• Azul:</b> Es un color que inspira tranquilidad y es relajante. Da una sensación de frescura y calma y se asocia al cielo y del agua. Es sinónimo de pureza, libertad, armonía, fidelidad, seriedad, seguridad, sinceridad y lealtad. Pero mucho de este da tristeza, melancolía, depresión y fatiga.</p>
+<p><b>• Verde:</b> Representa la naturaleza, humanidad, esperanza, fecundidad, equilibrio, ayuda a sentirse tranquilo y sereno. A nivel emocional es el color del equilibrio, de la esperanza y el crecimiento. En cultura occidental, también representa dinero y seguridad financiera. Ahora bien, también tiene su lado negativo, y es que es el color del veneno, de los celos y de lo demoníaco. Este color se usa como sedante y en casos de insomnio, fatiga, jaquecas y excitabilidad nerviosa. Pero también puede significar locura</p>
+<p><b>• Violeta:</b> El violeta se ha asociado a la realeza, intuición y espiritualidad. Ha sido muy empleado en pintura para dar la sensación de elegancia. Los tonos más claros del violeta evocan la primavera y el romance y los oscuros atraen el misterio, e incluso pueden simbolizar la creatividad. Los individuos que usan una vestimenta de este color suelen proyectar que son personas empáticas y afectivas, con tendencias artísticas y creativas. Disminuye angustia, fobia y miedo</p>
+<p><b>• Rojo:</b> El rojo está relacionado con el apetito, pero también de la dominancia, indica pasión, sexualidad, ímpetu, fuego y sangre. Con este color es posible irse a los dos extremos: al del amor y al de guerra. Las tonalidades más claras van a los aspectos energéticos del rojo, incluyendo la juventud, mientras que las más oscuras se asocian al poder. Se asocia a personas extrovertidas e impulsivas; además, puede ejercer influencia en el estado de ánimo de forma positiva para enfrentar miedos y mostrar seguridad</p>
+<p><b>• Rosa:</b> Se asocia a lo femenino, pero también a la amistad, al amor puro o a la delicadeza. Es un color que inspira calma, relaja y es romántico. También se asocia al azúcar y se utiliza para dar una sensación dulce y es un color que se relaciona con la infancia.</p>
+<p><b>• Blanco:</b> Es el color de la relajación e inspira pureza, paz, inocencia y la limpieza. Es un color que se puede emplear para la tranquilidad, la serenidad y purifica la mente.</p>
+<p><b>• Negro:</b> Transmite elegancia sobriedad y formalidad. Puede parecer distante y tiene asociados elementos negativos, porque es el color de la muerte y la destrucción. También despierta emociones negativas, como desesperación, tristeza, melancolía, infelicidad o irritabilidad. Es el color de lo misterioso y lo oculto.</p>
+<p><b>• Gris:</b> Se considera un color neutro, que tiene al equilibrio, orden, respeto y elegancia. También se asocia a la mediocridad o la decrepitud. El gris claro da paz, tenacidad y tranquilidad.</p>
 <p><b>•	Naranja:</b> Es el color de la acción, del movimiento y entusiasmo. Es un color alegre, que aumenta el optimismo y la confianza. También se asocia a la lujuria o la sensualidad. Sin embargo, exceso de naranja parece aumentar la ansiedad. Puede aumentar el optimismo, seguridad, confianza dando equilibro emocional siendo ideal con la baja autoestima; disminuye fatiga y estimula el sistema respiratorio.</p>
-<p><b>•Amarillo:</b> Se asocia a la sabiduría, la inteligencia, rapidez mental y la creatividad. En cambio respecto a su vertiente negativa simboliza la ira, la envidia, los celos y la traición.</p>
+<p><b>• Amarillo:</b> Se asocia a la sabiduría, la inteligencia, rapidez mental y la creatividad. En cambio respecto a su vertiente negativa simboliza la ira, la envidia, los celos y la traición.</p>
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Colores.png)
 
 ### <b>Inteligencia Creativa</b>
 
-<p>Todos somos creativos, la inteligencia creativa no es un don, se entrena y se desarrolla. Según Howard Gardner en su libro “Frames of Mind” propone que la inteligencia es "capacidad para solucionar problemas" y a partir de esta, establece que existen varias formas, o inteligencias múltiples, para solucionar problemas y que cada individuo utiliza una combinación única y particular de estas inteligencias para solucionar un problema.
-La inteligencia creativa es un mecanismo desarrollado para la sobrevivencia, en los diferentes medios (sociales o naturales).  Se manifiesta por las ganas de hacer algo, de resolver problemas, de innovar, pero sobre todo por sobrevivir y su motor es la pasión.
-Existen diferencias significativas entre el concepto general de inteligencia y el de inteligencia creativa que se muestran en el siguiente cuadro.</p>
+<p>Todos somos creativos, la inteligencia creativa no es un don, se entrena y se desarrolla. Según Howard Gardner en su libro “Frames of Mind” propone que la inteligencia es "capacidad para solucionar problemas" y a partir de esta, establece que existen varias formas, o inteligencias múltiples, para solucionar problemas y que cada individuo utiliza una combinación única y particular de estas inteligencias para solucionar un problema.</p>
+<p>La inteligencia creativa es un mecanismo desarrollado para la sobrevivencia, en los diferentes medios (sociales o naturales).  Se manifiesta por las ganas de hacer algo, de resolver problemas, de innovar, pero sobre todo por sobrevivir y su motor es la pasión.</p>
+<p>Existen diferencias significativas entre el concepto general de inteligencia y el de inteligencia creativa que se muestran en el siguiente cuadro.</p>
 
 <table>
 <tr>
@@ -972,48 +976,41 @@ Existen diferencias significativas entre el concepto general de inteligencia y e
 
 ### <b>Música</b>
 
-<p>En el antiguo Egipto los signos jeroglíficos que representaban la música de igual forma que a los estados de alegría y bienestar. Además, en Chino esta palabra está formada por dos ideogramas que significan disfrutar del sonido. 
-A través de la historia hay muchas coincidencias en significados y en todos ellos se alude a que la música resulta de una percepción agradable de sonidos y que producen un estado placentero. Por ejemplo, hace unos 6.000 años, el sonido de la voz y de los instrumentos musicales se utilizaba en los templos de Mesopotamia para aplacar la ira de los dioses y evitar que éstos arrasaran e inundaran sus cosechas.
-Cuando escuchamos música que nos gusta se activan determinadas sustancias químicas en nuestro organismo que actúan sobre el sistema nervioso central (SNC). Se estimulan neurotransmisores como dopamina, oxitocina y endorfinas, obteniendo un estado de alegría y el optimismo en general.
-Recientes estudios sobre las respuestas obtenidas mientras algunos individuos escuchaban acordes disonantes y consonantes revelaron que se activan diferentes zonas cerebrales, relacionadas con emociones distintas. Así, los acordes consonantes (armoniosos) activan la región órbito frontal 
-del hemisferio derecho y parte de un área del cuerpo calloso.
-En 1918 Hyde y Scalapino, científicos del laboratorio de fisiología de la Universidad de Kansas describieron como afectaba la música al ritmo cardíaco y a la presión sanguínea. Años más tarde, Diserens observó que también afectaba al ritmo respiratorio que parecía adaptarse o sincronizarse al de la música.
-En España cabe citar una obra del doctor Candela Ardid, profesor
-del Instituto Rubio y del Sanatorio de la Encarnación de
-Madrid en la que relata sus experiencias acerca del uso terapéutico
-de la música en pacientes psiquiátricos.
-En 1930, se realizaron los primeros ensayos con musicoterapia
-en una clínica privada de Nueva York, con resultados muy satisfactorios ya que se evidenció que la música era una terapia eficaz que actuaba a través del sistema nervioso y de los estados emotivos. El aumento o disminución de las secreciones glandulares influía sobre la circulación de la sangre y se conseguía regular la tensión arterial.
-En Francia, hay que destacar la labor e investigaciones del doctor Alfred Tomatis, otorrinolaringólogo, que dedicó gran parte de su vida a estudiar los efectos del sonido y sus aplicaciones terapéuticas, que aún hoy día están vigentes. En la mayoría de los libros suele citarse, como anécdota, su intervención en la curación de toda una comunidad de monjes franceses, al
-recomendarles que continuaran con los horarios habituales de sus rituales de cantos gregorianos que les habían sido reducidos por la nueva dirección del monasterio y al cabo de unos meses, se cuenta que los monjes recuperaron por completo su salud.
-La American Music Therapy Association (AMTA) define la musicoterapia como “una profesión, en el campo de la salud, que utiliza la música y actividades musicales para tratar las necesidades físicas, psicológicas y sociales de personas de todas las edades. La Musicoterapia mejora la calidad
-de vida de las personas sanas y cubre las necesidades de niños y adultos con discapacidades o enfermedades. Sus intervenciones pueden diseñarse para mejorar el bienestar, controlar el estrés, disminuir el dolor, expresar sentimientos, potenciar la memoria, mejorar la comunicación y facilitar la rehabilitación física.
-“El sonido influye en el proceso de curación de diversas maneras: altera las funciones celulares mediante efectos energéticos; hace que los sistemas biológicos funcionen con más homeostasis; calma la mente y con ello el cuerpo. Tiene efectos emocionales que influyen en los neurotransmisores y los neuropéptidos, que a su vez ayudarán a regular el sistema inmunitario” (Gaynor, 2001).
-También sabemos que cuando la música es extremadamente alta, ósea, cuando supera los 80 decibelios, atrofia una serie de neuronas del cerebro, produciendo taquicardias, cambios de humor, etc.</p>
+<p>En el antiguo Egipto los signos jeroglíficos que representaban la música de igual forma que a los estados de alegría y bienestar. Además, en Chino esta palabra está formada por dos ideogramas que significan disfrutar del sonido.</p>
+<p>A través de la historia hay muchas coincidencias en significados y en todos ellos se alude a que la música resulta de una percepción agradable de sonidos y que producen un estado placentero. Por ejemplo, hace unos 6.000 años, el sonido de la voz y de los instrumentos musicales se utilizaba en los templos de Mesopotamia para aplacar la ira de los dioses y evitar que éstos arrasaran e inundaran sus cosechas.</p>
+<p>Cuando escuchamos música que nos gusta se activan determinadas sustancias químicas en nuestro organismo que actúan sobre el sistema nervioso central (SNC). Se estimulan neurotransmisores como dopamina, oxitocina y endorfinas, obteniendo un estado de alegría y el optimismo en general.</p>
+<p>Recientes estudios sobre las respuestas obtenidas mientras algunos individuos escuchaban acordes disonantes y consonantes revelaron que se activan diferentes zonas cerebrales, relacionadas con emociones distintas. Así, los acordes consonantes (armoniosos) activan la región órbito frontal del hemisferio derecho y parte de un área del cuerpo calloso.</p>
+<p>En 1918 Hyde y Scalapino, científicos del laboratorio de fisiología de la Universidad de Kansas describieron como afectaba la música al ritmo cardíaco y a la presión sanguínea. Años más tarde, Diserens observó que también afectaba al ritmo respiratorio que parecía adaptarse o sincronizarse al de la música.</p>
+<p>En España cabe citar una obra del doctor Candela Ardid, profesor del Instituto Rubio y del Sanatorio de la Encarnación de Madrid en la que relata sus experiencias acerca del uso terapéutico de la música en pacientes psiquiátricos.</p>
+<p>En 1930, se realizaron los primeros ensayos con musicoterapia en una clínica privada de Nueva York, con resultados muy satisfactorios ya que se evidenció que la música era una terapia eficaz que actuaba a través del sistema nervioso y de los estados emotivos. El aumento o disminución de las secreciones glandulares influía sobre la circulación de la sangre y se conseguía regular la tensión arterial.</p>
+<p>En Francia, hay que destacar la labor e investigaciones del doctor Alfred Tomatis, otorrinolaringólogo, que dedicó gran parte de su vida a estudiar los efectos del sonido y sus aplicaciones terapéuticas, que aún hoy día están vigentes. En la mayoría de los libros suele citarse, como anécdota, su intervención en la curación de toda una comunidad de monjes franceses, al recomendarles que continuaran con los horarios habituales de sus rituales de cantos gregorianos que les habían sido reducidos por la nueva dirección del monasterio y al cabo de unos meses, se cuenta que los monjes recuperaron por completo su salud.</p>
+<p>La American Music Therapy Association (AMTA) define la musicoterapia como “una profesión, en el campo de la salud, que utiliza la música y actividades musicales para tratar las necesidades físicas, psicológicas y sociales de personas de todas las edades. La Musicoterapia mejora la calidad de vida de las personas sanas y cubre las necesidades de niños y adultos con discapacidades o enfermedades. Sus intervenciones pueden diseñarse para mejorar el bienestar, controlar el estrés, disminuir el dolor, expresar sentimientos, potenciar la memoria, mejorar la comunicación y facilitar la rehabilitación física.</p>
+<p>“El sonido influye en el proceso de curación de diversas maneras: altera las funciones celulares mediante efectos energéticos; hace que los sistemas biológicos funcionen con más homeostasis; calma la mente y con ello el cuerpo. Tiene efectos emocionales que influyen en los neurotransmisores y los neuropéptidos, que a su vez ayudarán a regular el sistema inmunitario” (Gaynor, 2001).</p>
+<p>También sabemos que cuando la música es extremadamente alta, ósea, cuando supera los 80 decibelios, atrofia una serie de neuronas del cerebro, produciendo taquicardias, cambios de humor, etc.</p>
 
 ## <b>Estado del arte<b>
 
 <p>En la actualidad la inteligencia emocional es muy importante en los diferentes aspectos de la vida y por eso esta ha ido avanzando casi a la par de la tecnología, usando los medios que esta nos facilita.
 Ahora se encuentra variedad de páginas o aplicaciones acerca de la inteligencia emocional, pero en su mayoría son teóricas. Algunos ejemplos son:</p>
 
-<b>•Portal de Inteligencia Emocional </b> (http://www.inteligenciaemocional-portal.org/)
+<b>• Portal de Inteligencia Emocional </b> (http://www.inteligenciaemocional-portal.org/)
 
-<p>Es una página web la cual expone diversos ensayos e investigaciones los cuales son relacionados a la inteligencia emocional. Además, en esta se citan frases para ayudar a vivir mejor, a ser más inteligente emocionalmente contigo mismo y los demás.
-Esta página recibe aportes externos</p>
+<p>Es una página web la cual expone diversos ensayos e investigaciones los cuales son relacionados a la inteligencia emocional. Además, en esta se citan frases para ayudar a vivir mejor, a ser más inteligente emocionalmente contigo mismo y los demás.</p>
+<p>Esta página recibe aportes externos</p>
 
-<b>•Proyect@ retratos</b>
+<b>• Proyect@ retratos</b>
 
 <p>Es una aplicación la cual busca aportar al aprendizaje de los niños por medio de dispositivos MultiTouch. Esta cuenta con diversas actividades entorno a lo que se relaciona con la teoría de la mente.
 Además, este se dirige especialmente a niños y niñas con el trastorno del espectro autista pero que de igual forma sirve para todos tipos de niños y niñas.</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Proyect%40retratos.png)
 
-<b>•Proyect@ emociones</b>
+<b>• Proyect@ emociones</b>
 
 <p>Es una aplicación la cual va enfocada a los niños dentro del espectro de autismo. Esta busca apoyar su desarrollo de la empatía</p>
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Proyect%40emociones.png)
 
-<b>•¿Cómo estas hoy?</b>
+<b>• ¿Cómo estas hoy?</b>
 
 <p>Es una aplicación la cual va enfocada en trabajar la inteligencia emocional. Tiene como objetivo ayudar a comprender como funcionan las emociones que se dan durante el día y como se podrían procesar de una mejor manera.
 Esta facilita en cierta medida el desarrollo de la inteligencia emocional a través de tomar conciencia.</p>
