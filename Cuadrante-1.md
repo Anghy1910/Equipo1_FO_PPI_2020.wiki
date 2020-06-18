@@ -31,7 +31,6 @@
 <p>oUsar base de datos para almacenar las respuestas del usuario.</p>
 
 ## <b>Diagrama de espina de pescado</b>
-<p>No se pueden adjuntar imágenes</p>
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Esquemadepescado.png)
 
