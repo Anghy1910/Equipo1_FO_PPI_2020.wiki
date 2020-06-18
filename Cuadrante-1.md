@@ -754,7 +754,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDqNo6tCePOjowh-szc81voeyR-iZf6MUSesiQ
 <p>Entonces podrá indicar su tiempo de trabajo y el tiempo de pausa activa</p>
 <p>Y tendrá una alarma/notificación según el tiempo indicado</p>
 
-<b>5.Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</b>
+<p>5.Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
 
 <b>•Escenario 1</b>
 
@@ -782,3 +782,203 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDqNo6tCePOjowh-szc81voeyR-iZf6MUSesiQ
 
 <b>•Escenario 2</b>
 
+<p>Dado que se registró exitosamente</p>
+<p>Cuando conteste la encuesta de forma errónea</p>
+<p>Entonces deberá corregirla</p>
+<p>Y enviarla </p>
+
+<p>7.Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+
+<b>•Escenario 1</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando este navegando por el aplicativo</p>
+<p>Entonces podrá responder cuál es su estado de ánimo actual</p>
+<p>Y enviarlo para tenerse en cuenta en el reporte semanal</p>
+
+<b>•Escenario 2</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando este navegando por el aplicativo podrá responder cuál es su estado de animo</p>
+<p>Entonces no responderá </p>
+<p>Y se saldrá del aplicativo</p>
+
+### <b>Mapa de historias de usuario</b>
+
+![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+
+## <b>Conceptos</b>
+
+### <b>Emociones</b>
+
+<p>Antes de los 90 el estudio del cerebro humano se centraba en el pensamiento racional ya que esta era la función principal del cerebro y que las emociones bloqueaban esa función. Pero gracias a neurocientíficos como Antonio Damasio y al desarrollo de nuevas técnicas de neuroimagen, se demostró que las emociones son clave a la hora de tomar decisiones correctas.
+Aunque la falta de control sobre las emociones puede dar conductas poco convenientes, los estudios demostraron que su ausencia lleva a una conducta irracional en la toma de decisiones. Es decir, las emociones adquieren un papel fundamental en la toma de decisiones y en la conducta, siendo el motor que impulsa a la acción y ayuda a seleccionar la conducta más idónea. 
+Las emociones son información sobre cómo debemos actuar ante lo que ocurre para darnos lo que nuestro cuerpo considera que necesitamos. Cuanto mejor las conozcamos mejor Inteligencia Emocional tendremos y más felices estaremos, porque sabremos darnos lo que necesitamos en cada momento.
+Pensamiento => Emociones => Acción => Resultado
+Paul Ekman, fue un psicólogo que estudio las emociones básicas y expresiones que estas emociones reflejaban en las caras. Ekman localizó una tribu que jamás había estado en contacto con la sociedad actual, para así tener una muestra aislada de posibles factores que hubieran podido crear otras emociones que no pertenecieran a ellos de forma natural. Este psicólogo concluyó que existen 6 emociones básicas que corresponden con expresiones biológicas universales de la especie humana: ira, tristeza, miedo, sorpresa, asco y alegría.
+</p>
+
+### <b>Diferencia entre emoción, sentimiento y sensación</b>
+
+<p>Todos son patrones de respuesta emocional que nuestro cuerpo genera y llevan consigo información para satisfacer nuestras necesidades. Es decir, que sea lo que sea, son reacciones que produce nuestro cuerpo y con ellas nos informa de lo que diferentes situaciones suponen o significan para nosotros.</p>
+
+<p>•Las sensaciones dependen más de cómo nuestros 5 sentidos reaccionan ante variaciones que se producen en nuestro entorno.</p>
+<p>•Las emociones se refieren más a estados afectivos o reacciones ante el ambiente acompañadas de cambios orgánicos influidos por la experiencia.</p>
+<p>•Los sentimientos se refieren más a conceptos globales de cómo nos vemos a nosotros mismos y a nuestra vivencia corporal sentida.</p>
+
+<p>Las emociones son reacciones neurofisiológicas desencadenadas por un estímulo interno o externo mientras que el sentimiento es la autopercepción de una emoción, es la expresión subjetiva de las emociones. Las emociones y sentimientos “marcan” las distintas opciones en nuestra toma de decisiones. 
+La manera en que las emociones y sentimientos de emoción influyen en nuestra toma de decisiones se produce a través de los marcadores somáticos. 
+</p>
+
+<b>•Miedo:<b> <p>Aparece por distanciamiento, separación o pérdida del vínculo. También por desengaños, al sentirnos defraudados o al perder la esperanza, cuando fracasamos y cuando perdemos la autoestima y cuando perdemos a un ser querido. Es la sensación de angustia que se genera ante la percepción de una amenaza. Esta emoción siempre va a depender de nuestras experiencias y de los recursos que tengamos para evaluar si esa situación es amenazante en sí o no.</p>
+<b>•Tristeza<b> <p>Es un estado anímico que ocurre por un acontecimiento desfavorable que suele manifestarse con signos exteriores como el llanto, pesimismo, melancolía, falta de ánimo, baja autoestima, en otros estados de insatisfacción</p>
+<b>•Enfado<b> <p>Se encuentra en la sensación de hallarse amenazado de forma física, a nuestra autoestima o a nuestro amor propio, a nuestros límites o frustrado en conseguir un determinado objetivo. Esta emoción activa dos diferentes tipos de respuesta: la lucha o la huida.</p>
+<b>•Alegria<b> <p>Es algo generado por algún hecho, puede durar unas horas, pero que no deja de ser específico en la línea de tiempo mientras que la felicidad es un estado de ánimo persistente en el tiempo, es una consecuencia del desarrollo de tu vida y de cómo eso te hace sentir cuando evalúas cómo estás llevando tu vida</p>
+
+### <b>Como puede ayudarnos las emociones</b>
+
+<p>•A conocernos mejor.</p>
+<p>•Saber lo que necesitamos.</p>
+<p>•Gestionarlas y darme lo que necesito.</p>
+<p>•El conocimiento y control de emociones aumentarán nuestra autoestima.</p>
+<p>•Nos van a ayudar a saber si las cosas que hago en mi día a día me gustan de verdad, si el trabajo que realizo me llena o lo hago por rutina, etc.</p>
+<p>•Las emociones nos van a ayudar a ser más felices con nosotros mismos y con los que nos rodean.</p>
+
+### <b>Emociones primarias y secundarias</b>
+
+<b>Primarias</b>
+
+<p>Son las emociones básicas, las que sentimos en el fondo y las que definen verdaderamente lo que sentimos y dentro de estas están las saludables o no saludables. Estas son dadas ante situaciones del momento y pide cubrir una necesidad que estas traen, como:</p>
+
+<p>oEl enfado te dice que tus límites han sido sobrepasados o que no te están dando lo que solicitas. Debes establecer y proteger tus límites.</p>
+<p>oLa tristeza te dice que has perdido algo importante o que tu necesidad de amor y afecto no está atendida. Para llorar o refugiarte.</p>
+<p>oEl miedo te dice que estás en peligro o que no estás seguro. Para huir o atacar.</p>
+<p>oLa sorpresa que existe algo nuevo, que merece la pena investigar. Para indagar en lo ocurrido.</p>
+<p>oEl asco te dice que lo que estás experimentando es malo para ti. Para expulsar.</p>
+<p>oLa alegría que has alcanzado una meta o que ha ocurrido algo beneficioso para ti. Para disfrutar lo ocurrido.</p>
+
+<p>Las no saludables responden a malestares crónicos establecidos durante años que siguen siendo primarias, pero no se gestionaron bien y se han quedado latentes. Algunos ejemplos de estas son: </p>
+
+<p>oLa sensación de ser víctima</p>
+<p>oSentirte que no existes, que estás solo, que no vales nada</p>
+<p>oLa gran sensación de humillación o esa recurrente sensación de devastación al recibir una crítica.</p>
+<p>oUna sensación central de vergüenza, de inseguridad, de falta de valía o de no sentirse amado o merecedor de amor que parece que siempre está ahí. </p>
+
+<p>Para decidir si la emoción primaria es saludable o no, tenemos que preguntarnos:</p>
+
+<p>•¿Esto que estoy sintiendo es una respuesta a otras experiencias pasadas, en vez de ser, principalmente, una respuesta a lo que está ocurriendo en este momento?</p>
+<p>•¿Existe un patrón de sentimiento de malestar recurrente?</p>
+<p>•¿Es un sentimiento familiar de estar atascado?</p>
+
+<b>Secundarias</b>
+
+<p>Son emociones defensivas que esconden nuestro sentimiento verdadero o primario. En algunas ocasiones se ocultan las primarias para “protegerse” de ellas debido a nuestras creencias limitantes.</p>
+
+### <b>Salud emocional</b>
+
+<p>Actualmente, el concepto de salud ha dejado de referirse exclusivamente al ámbito físico o biológico, y como expresa la OMS “La Salud Integral es el estado de bienestar físico, emocional y social de un individuo”. No es posible comprender el concepto de Salud, más aún el concepto de Salud Integral, sin considerar uno de sus componentes indispensable la Salud Emocional.
+Ante todo, este conocimiento acumulado, la evidencia, las certezas y las necesidades de nuestro tiempo, y teniendo en cuenta que estamos en un tiempo en el que cuidamos nuestro físico, nuestra alimentación, nuestro ocio ¿Por qué no destinar tiempo para desarrollar y entrenar nuestras habilidades emocionales?</p>
+
+### <b>Inteligencia emocionalSignifica ser consciente de las emociones que se hallan tras nuestro comportamiento, así como su impacto en las demás personas, además de aprender cómo manejar esas emociones, tanto nuestras como los otros, especialmente cuando estamos bajo presión
+Los expertos coinciden en que este tipo de inteligencia juega un papel vital en el éxito tanto personal como profesional, siendo incluso más importante que el cociente intelectual. En cualquier caso, la Inteligencia Emocional parece estar vinculada a todo, desde la toma de decisiones para el rendimiento académico.</b>
+
+<b>Origen</b>
+
+<p>Peter Salovey y John D. Mayer fueron los principales investigadores de la Inteligencia Emocional en 1990. En su influyente artículo “Inteligencia Emocional”, la definen como “el subconjunto de la inteligencia social que implica la capacidad de monitorizar los sentimientos y emociones propios y de los demás, de discriminar entre ellos y utilizar esta información para guiar el pensamiento de uno y acciones” (1990).
+Salovey y Mayer propusieron un modelo que identifica cuatro factores diferentes de la Inteligencia Emocional y que son: la percepción emocional, la capacidad de razonar usando las emociones, la capacidad de comprender las emociones y la capacidad de manejar las emociones.</p>
+
+<b>Los 5 componentes de la inteligencia emocional</b>
+
+<p>1.Conciencia de uno mismo o autoconciencia emocional</p>
+<p>2.Autorregulación o autocontrol emocional</p>
+<p>3.Habilidades sociales o relaciones interpersonales</p>
+<p>4.Empatía o reconocimiento de las emociones de los demás</p>
+<p>5.Automotivación</p>
+
+### <b>Colores</b>
+
+<p>Existen diferentes colores en la naturaleza, y cada uno de ellos afecta a nuestras emociones de manera distinta.</p>
+
+<b>Psicología de los colores</b>
+
+<p>Nuestros ojos por sí solos no pueden ver; en el cerebro hay un área específica para la visión (lóbulo occipital). Pero, ésta no es la única región del cerebro que está involucrada en los procesos de la visión, pues desde la corteza occipital se manda información a otras partes, como el lóbulo frontal o el tálamo. Es por eso por lo que el color es capaz de estimular o crear alegría o tristeza.
+Aunque la percepción del color es un proceso individual y subjetivo, los factores culturales también influyen en cómo el color nos afecta.</p>
+
+<b>¿Cómo afectan los colores a nivel emocional?</b>
+
+<p><b>•Azul:</b> Es un color que inspira tranquilidad y es relajante. Da una sensación de frescura y calma y se asocia al cielo y del agua. Es sinónimo de pureza, libertad, armonía, fidelidad, seriedad, seguridad, sinceridad y lealtad. Pero mucho de este da tristeza, melancolía, depresión y fatiga.</p>
+<p><b>•Verde:</b> Representa la naturaleza, humanidad, esperanza, fecundidad, equilibrio, ayuda a sentirse tranquilo y sereno. A nivel emocional es el color del equilibrio, de la esperanza y el crecimiento. En cultura occidental, también representa dinero y seguridad financiera. Ahora bien, también tiene su lado negativo, y es que es el color del veneno, de los celos y de lo demoníaco. Este color se usa como sedante y en casos de insomnio, fatiga, jaquecas y excitabilidad nerviosa. Pero también puede significar locura</p>
+<p><b>•Violeta:</b> El violeta se ha asociado a la realeza, intuición y espiritualidad. Ha sido muy empleado en pintura para dar la sensación de elegancia. Los tonos más claros del violeta evocan la primavera y el romance y los oscuros atraen el misterio, e incluso pueden simbolizar la creatividad. Los individuos que usan una vestimenta de este color suelen proyectar que son personas empáticas y afectivas, con tendencias artísticas y creativas. Disminuye angustia, fobia y miedo</p>
+<p><b>•Rojo:</b> El rojo está relacionado con el apetito, pero también de la dominancia, indica pasión, sexualidad, ímpetu, fuego y sangre. Con este color es posible irse a los dos extremos: al del amor y al de guerra. Las tonalidades más claras van a los aspectos energéticos del rojo, incluyendo la juventud, mientras que las más oscuras se asocian al poder. Se asocia a personas extrovertidas e impulsivas; además, puede ejercer influencia en el estado de ánimo de forma positiva para enfrentar miedos y mostrar seguridad</p>
+<p><b>•Rosa:</b> Se asocia a lo femenino, pero también a la amistad, al amor puro o a la delicadeza. Es un color que inspira calma, relaja y es romántico. También se asocia al azúcar y se utiliza para dar una sensación dulce y es un color que se relaciona con la infancia.</p>
+<p><b>•Blanco:</b> Es el color de la relajación e inspira pureza, paz, inocencia y la limpieza. Es un color que se puede emplear para la tranquilidad, la serenidad y purifica la mente.</p>
+<p><b>•Negro:</b> Transmite elegancia sobriedad y formalidad. Puede parecer distante y tiene asociados elementos negativos, porque es el color de la muerte y la destrucción. También despierta emociones negativas, como desesperación, tristeza, melancolía, infelicidad o irritabilidad. Es el color de lo misterioso y lo oculto.</p>
+<p><b>•Gris:</b> Se considera un color neutro, que tiene al equilibrio, orden, respeto y elegancia. También se asocia a la mediocridad o la decrepitud. El gris claro da paz, tenacidad y tranquilidad.</p>
+<p><b>•	Naranja:</b> Es el color de la acción, del movimiento y entusiasmo. Es un color alegre, que aumenta el optimismo y la confianza. También se asocia a la lujuria o la sensualidad. Sin embargo, exceso de naranja parece aumentar la ansiedad. Puede aumentar el optimismo, seguridad, confianza dando equilibro emocional siendo ideal con la baja autoestima; disminuye fatiga y estimula el sistema respiratorio.</p>
+<p><b>•Amarillo:</b> Se asocia a la sabiduría, la inteligencia, rapidez mental y la creatividad. En cambio respecto a su vertiente negativa simboliza la ira, la envidia, los celos y la traición.</p>
+
+### <b>Inteligencia Creativa</b>
+
+<p>Todos somos creativos, la inteligencia creativa no es un don, se entrena y se desarrolla. Según Howard Gardner en su libro “Frames of Mind” propone que la inteligencia es "capacidad para solucionar problemas" y a partir de esta, establece que existen varias formas, o inteligencias múltiples, para solucionar problemas y que cada individuo utiliza una combinación única y particular de estas inteligencias para solucionar un problema.
+La inteligencia creativa es un mecanismo desarrollado para la sobrevivencia, en los diferentes medios (sociales o naturales).  Se manifiesta por las ganas de hacer algo, de resolver problemas, de innovar, pero sobre todo por sobrevivir y su motor es la pasión.
+Existen diferencias significativas entre el concepto general de inteligencia y el de inteligencia creativa que se muestran en el siguiente cuadro.</p>
+
+<table>
+<tr>
+  <td><strong>Inteligencia general</strong></td>
+  <td>Es conservadora, práctica, disciplinada, lógica, dirigida y realista.</td>
+  <td><strong>Inteligencia Creativa</strong></td>
+  <td>Es innovadora, valiente, abierta, amena, revolucionaria y libre.</td>
+</table>
+
+### <b>Música</b>
+
+<p>En el antiguo Egipto los signos jeroglíficos que representaban la música de igual forma que a los estados de alegría y bienestar. Además, en Chino esta palabra está formada por dos ideogramas que significan disfrutar del sonido. 
+A través de la historia hay muchas coincidencias en significados y en todos ellos se alude a que la música resulta de una percepción agradable de sonidos y que producen un estado placentero. Por ejemplo, hace unos 6.000 años, el sonido de la voz y de los instrumentos musicales se utilizaba en los templos de Mesopotamia para aplacar la ira de los dioses y evitar que éstos arrasaran e inundaran sus cosechas.
+Cuando escuchamos música que nos gusta se activan determinadas sustancias químicas en nuestro organismo que actúan sobre el sistema nervioso central (SNC). Se estimulan neurotransmisores como dopamina, oxitocina y endorfinas, obteniendo un estado de alegría y el optimismo en general.
+Recientes estudios sobre las respuestas obtenidas mientras algunos individuos escuchaban acordes disonantes y consonantes revelaron que se activan diferentes zonas cerebrales, relacionadas con emociones distintas. Así, los acordes consonantes (armoniosos) activan la región órbito frontal 
+del hemisferio derecho y parte de un área del cuerpo calloso.
+En 1918 Hyde y Scalapino, científicos del laboratorio de fisiología de la Universidad de Kansas describieron como afectaba la música al ritmo cardíaco y a la presión sanguínea. Años más tarde, Diserens observó que también afectaba al ritmo respiratorio que parecía adaptarse o sincronizarse al de la música.
+En España cabe citar una obra del doctor Candela Ardid, profesor
+del Instituto Rubio y del Sanatorio de la Encarnación de
+Madrid en la que relata sus experiencias acerca del uso terapéutico
+de la música en pacientes psiquiátricos.
+En 1930, se realizaron los primeros ensayos con musicoterapia
+en una clínica privada de Nueva York, con resultados muy satisfactorios ya que se evidenció que la música era una terapia eficaz que actuaba a través del sistema nervioso y de los estados emotivos. El aumento o disminución de las secreciones glandulares influía sobre la circulación de la sangre y se conseguía regular la tensión arterial.
+En Francia, hay que destacar la labor e investigaciones del doctor Alfred Tomatis, otorrinolaringólogo, que dedicó gran parte de su vida a estudiar los efectos del sonido y sus aplicaciones terapéuticas, que aún hoy día están vigentes. En la mayoría de los libros suele citarse, como anécdota, su intervención en la curación de toda una comunidad de monjes franceses, al
+recomendarles que continuaran con los horarios habituales de sus rituales de cantos gregorianos que les habían sido reducidos por la nueva dirección del monasterio y al cabo de unos meses, se cuenta que los monjes recuperaron por completo su salud.
+La American Music Therapy Association (AMTA) define la musicoterapia como “una profesión, en el campo de la salud, que utiliza la música y actividades musicales para tratar las necesidades físicas, psicológicas y sociales de personas de todas las edades. La Musicoterapia mejora la calidad
+de vida de las personas sanas y cubre las necesidades de niños y adultos con discapacidades o enfermedades. Sus intervenciones pueden diseñarse para mejorar el bienestar, controlar el estrés, disminuir el dolor, expresar sentimientos, potenciar la memoria, mejorar la comunicación y facilitar la rehabilitación física.
+“El sonido influye en el proceso de curación de diversas maneras: altera las funciones celulares mediante efectos energéticos; hace que los sistemas biológicos funcionen con más homeostasis; calma la mente y con ello el cuerpo. Tiene efectos emocionales que influyen en los neurotransmisores y los neuropéptidos, que a su vez ayudarán a regular el sistema inmunitario” (Gaynor, 2001).
+También sabemos que cuando la música es extremadamente alta, ósea, cuando supera los 80 decibelios, atrofia una serie de neuronas del cerebro, produciendo taquicardias, cambios de humor, etc.</p>
+
+## <b>Estado del arte<b>
+
+<p>En la actualidad la inteligencia emocional es muy importante en los diferentes aspectos de la vida y por eso esta ha ido avanzando casi a la par de la tecnología, usando los medios que esta nos facilita.
+Ahora se encuentra variedad de páginas o aplicaciones acerca de la inteligencia emocional, pero en su mayoría son teóricas. Algunos ejemplos son:</p>
+
+<b>•Portal de Inteligencia Emocional </b> (http://www.inteligenciaemocional-portal.org/)
+
+<p>Es una página web la cual expone diversos ensayos e investigaciones los cuales son relacionados a la inteligencia emocional. Además, en esta se citan frases para ayudar a vivir mejor, a ser más inteligente emocionalmente contigo mismo y los demás.
+Esta página recibe aportes externos</p>
+
+<b>•Proyect@ retratos</b>
+
+<p>Es una aplicación la cual busca aportar al aprendizaje de los niños por medio de dispositivos MultiTouch. Esta cuenta con diversas actividades entorno a lo que se relaciona con la teoría de la mente.
+Además, este se dirige especialmente a niños y niñas con el trastorno del espectro autista pero que de igual forma sirve para todos tipos de niños y niñas.</p>
+![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+
+<b>•Proyect@ emociones</b>
+
+<p>Es una aplicación la cual va enfocada a los niños dentro del espectro de autismo. Esta busca apoyar su desarrollo de la empatía</p>
+
+![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+
+<b>•¿Cómo estas hoy?</b>
+
+<p>Es una aplicación la cual va enfocada en trabajar la inteligencia emocional. Tiene como objetivo ayudar a comprender como funcionan las emociones que se dan durante el día y como se podrían procesar de una mejor manera.
+Esta facilita en cierta medida el desarrollo de la inteligencia emocional a través de tomar conciencia.</p>
+
+![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+
+<p>No hay muchas apps y/o páginas que sean didácticas pero lo que podemos encontrar fácilmente son diversos textos, páginas y aplicaciones que son teóricas e intenta de informar acerca de este tema.</p>
