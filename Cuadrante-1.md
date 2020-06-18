@@ -422,6 +422,9 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <p>12. ¿Qué exigen más en los trabajos actuales? ¿control de las emociones o ser inteligente?</p>
 
 ## <b>Estadísticas y validación con usuarios </b>
+
+### <b>Con usuarios</b>
+
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta1.png)
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta2.png)
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta3.png)
@@ -458,6 +461,21 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta34.png)
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta35.png)
 
+### <b>Con expertos</b>
+
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos1.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos2.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos3.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos4.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos5.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos6.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos7.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos8.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos9.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos10.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos11.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nexpertos12.png)
+
 ## <b>Casos de uso</b>
 
 ### <b>• Actores</b>
@@ -492,7 +510,7 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Nombre</b></td>
-  <td>Ingresar a la página web</td>
+  <td>Ingresar a la pagina web</td>
 </tr>
 <tr>
   <td><b>Descripción</b></td>
@@ -504,26 +522,27 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>• Usuario no registrado</p>
+  <td>• Usuario no registrado
 <p>• Usuario registrado</p>
-<p>• Administrador</p></td>
+<p>• Administrador</p>
+</td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
   <td><p>1. a. Cancela la carga de la página y no entra</p>
 <p> b. El hipervínculo no funciona/no le da</p>
 <p>3. a. En caso de ya estar registrado, da clic al botón ingresar y pone su usuario y contraseña</p>
-<p>   b. No completa el registro con éxito por no ingresar los datos completos/le falta un espacio o fallo del servidor</p></td>
+<p>   b. No completa el registro con éxito por no ingresar los datos completos/le falta un espacio o fallo del servidor</p>
+</td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>• Tener internet y un explorador</td>
+  <td> • Tener internet y un explorador</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
   <td>El usuario ve con éxito la página y/o se registra/ingresa con éxito</td>
 </tr>
-<tr>
 </table>
 
 <table>
@@ -547,25 +566,27 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <tr>
   <td><b>Actores</b></td>
   <td><p>• Usuario no registrado</p>
-<p>• Administrador</p></td>
+<p>• Administrador</p>
+</td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1. a. No ingresar al formulario de registro</p>
-<p>2. a. No relleno todos los campos pedidos</p>
-<p>4. a. Cancelar el mensaje de verificación</p>
-<p>5. a. Fallo en el registro</p></td>
+  <td><p>1.a. No ingresar al formulario de registro</p>
+<p> 2.a No relleno todos los campos pedidos</p>
+<p>4.a. Cancelar el mensaje de verificación</p>
+<p>5.a. Fallo en el registro</p>
+</td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
   <td><p>• Haber ingresado a la pagina</p>
-  <p>• Haber ingresado al formulario de registro</p></td>
+<p>• Haber ingresado al formulario de registro</p>
+</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
   <td>El usuario queda registrado correctamente en la base de datos y puede ingresar a la plataforma y sus actividades</td>
 </tr>
-<tr>
 </table>
 
 <table>
@@ -587,25 +608,25 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
   <td><b>Actores</b></td>
-  <td><p>• Usuario registrado</p>
+  <td>• Usuario registrado</td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>2. a. Falla del sistema haciendo que no aparezca la encuesta</p>
-<p>3. a. No haber rellenado todo lo solicitado</p>
-<p>   b. Haber rellenado algún campo mal</p>
-<p>4. a. Error al enviarse</p>
-<p>   b. Reenviar</p></td>
+  <td><p>2.a. Falla del sistema haciendo que no aparezca la encuesta</p>
+<p>3.a. No haber rellenado todo lo solicitado</p>
+<p>4.a. Error al enviarse</p>
+<p>a. Reenviar</p>
+</td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>• Haberse registrado correctamente</td>
+  <td><p>• Haberse registrado correctamente</p>
+</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
   <td>El usuario queda oficialmente como miembro de la plataforma e inicia su experiencia personalizada</td>
 </tr>
-<tr>
 </table>
 
 <table>
@@ -629,22 +650,24 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
   <td><b>Actores</b></td>
   <td><p>• Usuario registrado</p>
 <p>• Sistema</p>
+</td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1. a. Ingreso fallido</p>
-<p>3. a. Al escoger la actividad lo lleva a la que no es por fallo del sistema</p>
-<p>   b. El usuario se retracta y desea escoger otra actividad</p>
+  <td><p>1.a. Ingreso fallido</p>
+<p>3.a Al escoger la actividad lo lleva a la que no es por fallo del sistema</p>
+<p>b. El usuario se retracta y desea escoger otra actividad</p>
+</td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
-  <td>• Iniciar sesión</td>
+  <td><p>• Iniciar sesión</p>
+</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
   <td>El usuario termina su actividad satisfactoriamente </td>
 </tr>
-<tr>
 </table>
 
 <table>
@@ -666,25 +689,26 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <tr>
   <td><b>Actores</b></td>
   <td><p>• Usuario registrado</p>
-<p>• Usuario registrado</p>
 <p>• Administrador</p>
-<p>• Sistema</p></td>
+<p>• Sistema</p>
+</td>
 </tr>
 <tr>
   <td><b>Flujos alternos y excepcionales</b></td>
-  <td><p>1. a. Error al iniciar sesión</p>
-<p>3. a. No ve estadísticas porque no lleva lo suficiente usando la plataforma</p>
+  <td><p>1.a. Error al iniciar sesión</p>
+<p>3.a. No ve estadísticas porque no lleva lo suficiente usando la plataforma</p>
+</td>
 </tr>
 <tr>
   <td><b>Precondiciones</b></td>
   <td><p>• Iniciar sesión</p>
-  <p>• Llevar mínimo una semana usando el sistema</p></td>
+<p>• Llevar mínimo una semana usando el sistema</p>
+</td>
 </tr>
 <tr>
   <td><b>Postcondiciones</b></td>
   <td>El usuario ve su progreso e identifica lo que ha hecho y sus actitudes a lo largo de la semana</td>
 </tr>
-<tr>
 </table>
 
 ## <b>Especificación de requisitos</b>
@@ -1000,7 +1024,7 @@ Ahora se encuentra variedad de páginas o aplicaciones acerca de la inteligencia
 <p>Es una aplicación la cual busca aportar al aprendizaje de los niños por medio de dispositivos MultiTouch. Esta cuenta con diversas actividades entorno a lo que se relaciona con la teoría de la mente.
 Además, este se dirige especialmente a niños y niñas con el trastorno del espectro autista pero que de igual forma sirve para todos tipos de niños y niñas.</p>
 
-
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/proyectretratos.png)
 
 <b>• Proyect@ emociones</b>
 
