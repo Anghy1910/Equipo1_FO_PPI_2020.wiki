@@ -422,7 +422,41 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 <p>12.¿Qué exigen más en los trabajos actuales? ¿control de las emociones o ser inteligente?</p>
 
 ## <b>Estadísticas y validación con usuarios </b>
-![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramacasosdeuso.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta1.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta2.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta3.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta4.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta5.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta6.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta7.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta8.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta9.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta10.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta11.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta12.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta13.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta14.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta15.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta16.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta17.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta18.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta19.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta20.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta21.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta22.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta23.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta24.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta25.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta26.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta27.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta28.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta29.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta30.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta31.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta32.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta33.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta34.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Validaci%C3%B3nencuesta35.png)
 
 ## <b>Casos de uso</b>
 
@@ -448,8 +482,7 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 
 ### <b>Diagrama casos de uso</b>
 
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
-
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramacasosdeuso.png)
 ### <b>Especificación casos de uso</b>
 
 <table>
@@ -652,6 +685,8 @@ https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edi
 </tr>
 <tr>
 </table>
+
+
 
 ## <b>Especificación de requisitos</b>
 
