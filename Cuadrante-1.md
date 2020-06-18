@@ -33,10 +33,10 @@
 ## <b>Diagrama de espina de pescado</b>
 <p>No se pueden adjuntar imágenes</p>
 
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Esquemadepescado.png)
 
 ## <b>Identificación de los interesados</b>
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramainteresados.png)
 
 ### <b>Descripción de los interesados</b>
 
@@ -405,6 +405,9 @@ Cliente interesado en mejorar el conocimiento de las emociones en sus miembros y
 https://docs.google.com/forms/d/e/1FAIpQLSdDqNo6tCePOjowh-szc81voeyR-iZf6MUSesiQfTxrLw1G5g/viewform
 
 ### <b>•Preguntas para psicólogos</b>
+
+https://docs.google.com/forms/d/1VFMAq8_zu-SXfimGUMXdi1QZuS1I9gPLCdyYtiUC240/edit
+
 <p>1.¿Qué influencia tienen los colores en las personas y sus actitudes?</p>
 <p>2.¿Importa el entorno en que la persona se encuentre para el desarrollo de sus emociones?</p>
 <p>3.¿Qué actividades benefician el desarrollo y aprendizaje de las emociones propias?</p>
@@ -419,7 +422,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDqNo6tCePOjowh-szc81voeyR-iZf6MUSesiQ
 <p>12.¿Qué exigen más en los trabajos actuales? ¿control de las emociones o ser inteligente?</p>
 
 ## <b>Estadísticas y validación con usuarios </b>
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramacasosdeuso.png)
 
 ## <b>Casos de uso</b>
 
@@ -805,7 +808,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdDqNo6tCePOjowh-szc81voeyR-iZf6MUSesiQ
 
 ### <b>Mapa de historias de usuario</b>
 
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
 
 ## <b>Conceptos</b>
 
@@ -917,6 +920,8 @@ Aunque la percepción del color es un proceso individual y subjetivo, los factor
 <p><b>•	Naranja:</b> Es el color de la acción, del movimiento y entusiasmo. Es un color alegre, que aumenta el optimismo y la confianza. También se asocia a la lujuria o la sensualidad. Sin embargo, exceso de naranja parece aumentar la ansiedad. Puede aumentar el optimismo, seguridad, confianza dando equilibro emocional siendo ideal con la baja autoestima; disminuye fatiga y estimula el sistema respiratorio.</p>
 <p><b>•Amarillo:</b> Se asocia a la sabiduría, la inteligencia, rapidez mental y la creatividad. En cambio respecto a su vertiente negativa simboliza la ira, la envidia, los celos y la traición.</p>
 
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Colores.png)
+
 ### <b>Inteligencia Creativa</b>
 
 <p>Todos somos creativos, la inteligencia creativa no es un don, se entrena y se desarrolla. Según Howard Gardner en su libro “Frames of Mind” propone que la inteligencia es "capacidad para solucionar problemas" y a partir de esta, establece que existen varias formas, o inteligencias múltiples, para solucionar problemas y que cada individuo utiliza una combinación única y particular de estas inteligencias para solucionar un problema.
@@ -966,19 +971,19 @@ Esta página recibe aportes externos</p>
 
 <p>Es una aplicación la cual busca aportar al aprendizaje de los niños por medio de dispositivos MultiTouch. Esta cuenta con diversas actividades entorno a lo que se relaciona con la teoría de la mente.
 Además, este se dirige especialmente a niños y niñas con el trastorno del espectro autista pero que de igual forma sirve para todos tipos de niños y niñas.</p>
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Proyect%40retratos.png)
 
 <b>•Proyect@ emociones</b>
 
 <p>Es una aplicación la cual va enfocada a los niños dentro del espectro de autismo. Esta busca apoyar su desarrollo de la empatía</p>
 
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Proyect%40emociones.png)
 
 <b>•¿Cómo estas hoy?</b>
 
 <p>Es una aplicación la cual va enfocada en trabajar la inteligencia emocional. Tiene como objetivo ayudar a comprender como funcionan las emociones que se dan durante el día y como se podrían procesar de una mejor manera.
 Esta facilita en cierta medida el desarrollo de la inteligencia emocional a través de tomar conciencia.</p>
 
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1597276800&v=beta&t=YZSqZMlO3qj-I-IFiPlCWDGzmPRFZuU6yfspzR-JVpk)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/C%C3%B3moestashoy.png)
 
 <p>No hay muchas apps y/o páginas que sean didácticas pero lo que podemos encontrar fácilmente son diversos textos, páginas y aplicaciones que son teóricas e intenta de informar acerca de este tema.</p>
