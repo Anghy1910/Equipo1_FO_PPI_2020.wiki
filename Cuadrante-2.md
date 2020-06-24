@@ -53,7 +53,7 @@
 
 <table>
 <tr>
-  <td><b>Designación</b>bgcolor=#E6ACD9</td>
+  <td><b>Designación</b></td>
   <td>Caso de uso #1</td>
 </tr>
 <tr>
