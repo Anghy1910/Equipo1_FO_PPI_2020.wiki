@@ -6,7 +6,7 @@
 
 ## <b>Diagrama de espina de pescado</b>
 
-![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Esquemadepescado.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/DiagramaDePescado.png)
 
 ## <b>Identificación de los interesados</b>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramainteresados.png)
