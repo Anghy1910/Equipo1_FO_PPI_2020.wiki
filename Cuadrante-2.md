@@ -258,3 +258,160 @@
   <td>El usuario ve su progreso e identifica lo que ha hecho y sus actitudes a lo largo de la semana</td>
 </tr>
 </table>
+
+## <b>Especificación de requisitos</b>
+
+### <b>• Especificación historias de usuario</b>
+
+<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
+<p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
+<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
+<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
+<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
+<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
+<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+
+### <b>• Criterios de aceptación</b>
+
+<p>1. * Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Comprobar la salida de audio del dispositivo</p>
+<p>* Tener conexión a internet</p>
+
+<p>2. * Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Escoger la estrategia que desea ver/hacer</p>
+
+<p>3.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Haber estado mínimamente una semana usando el aplicativo</p>
+<p>* Haber respondido las preguntas diarias</p>
+<p>* Haber empezado/realizado como mínimo una actividad</p>
+
+<p>4.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Tener registro de la hora en que entro el usuario</p>
+<p>* El usuario debe colocar cuanto durara el tiempo de trabajo y cuanto las pausas activas</p>
+
+<p>5.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Estar registrado o registrarse con la cuenta del correo</p>
+<p>* Tener cuenta de correo</p>
+
+<p>6.* Registrarse</p>
+<p>* Leer la encuesta con detenimiento</p>
+<p>* Responder la encuesta</p>
+<p>* Guardar encuesta</p>
+
+<p>7.* Iniciar sesión </p>
+<p>* Responder sinceramente cuál es su estado de animo </p>
+<p>* Guardar la respuesta para reporte semanal</p>
+
+### <b>• Documentar pruebas de aceptación</b>
+
+<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que el usuario tiene internet </p>
+<p>E inicio sesión</p>
+<p>Cuando el usuario entre a la sección de música</p>
+<p>Entonces escogerá un tipo de música que quiere escuchar</p>
+<p>Y la canción que desea</p>
+<p>Y podrá escuchar música mientras este en el aplicativo</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que el usuario tenga internet</p>
+<p>E inicio sesión </p>
+<p>Y tenga la salida de audio mala</p>
+<p>Cuando el usuario ponga música</p>
+<p>Entonces se reproducirá la canción </p>
+<p>Y no se escuchará</p>
+
+<p>2. Como usuario quiero diversas estrategias lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que haya iniciado sesión</p>
+<p>Cuando haya escogido la actividad que quiere realizar</p>
+<p>Cuando haya escogido la actividad que quiere realizar</p>
+<p>Y hacerla </p>
+
+<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que haya iniciado sesión </p>
+<p>Y haya usado el aplicativo como mínimo una semana</p>
+<p>Y haya realizado mínimo una actividad</p>
+<p>Y haya respondido las preguntas diarias</p>
+<p>Cuando vaya a la sección de progreso</p>
+<p>Entonces podrá ver sus estadísticas de uso y progreso</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que haya iniciado sesión </p>
+<p>Cuando vaya a la sección de progreso</p>
+<p>Entonces no podrá ver sus estadísticas de uso y progreso</p>
+
+<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando vaya al apartado del temporizador</p>
+<p>Entonces podrá indicar su tiempo de trabajo y el tiempo de pausa activa</p>
+<p>Y tendrá una alarma/notificación según el tiempo indicado</p>
+
+<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que no se ha registrado</p>
+<p>Cuando vaya al formulario de registro</p>
+<p>Entonces podrá ingresar con su correo electrónico</p>
+<p>Y sincronizar la cuenta con este</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que ya se registro</p>
+<p>Cuando inicie sesión</p>
+<p>Entonces podrá ir a la sección configuración</p>
+<p>Y sincronizar con el correo electrónico </p>
+
+<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que ya se registro</p>
+<p>Y lo hizo exitosamente</p>
+<p>Cuando envié el registro</p>
+<p>Entonces podrá contestar una encuesta de información básica</p>
+<p>Y será sincero al responder</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que se registró exitosamente</p>
+<p>Cuando conteste la encuesta de forma errónea</p>
+<p>Entonces deberá corregirla</p>
+<p>Y enviarla </p>
+
+<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando este navegando por el aplicativo</p>
+<p>Entonces podrá responder cuál es su estado de ánimo actual</p>
+<p>Y enviarlo para tenerse en cuenta en el reporte semanal</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando este navegando por el aplicativo podrá responder cuál es su estado de animo</p>
+<p>Entonces no responderá </p>
+<p>Y se saldrá del aplicativo</p>
+
+### <b>Mapa de historias de usuario</b>
+
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
