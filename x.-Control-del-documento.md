@@ -76,7 +76,7 @@
 <tr>
   <td>24/06/2020</td>
   <td>Equipo PPI</td>
-  <td>Se añade corrección de diagrama de pescado a consejo del asesor y se cambia informacion que estaba en el cuadrante 1 y no pertenecia a este al 2</td>
+  <td>Se añade corrección de diagrama de pescado a consejo del asesor y se cambia informacion que estaba en el cuadrante 1 y no pertenecia a este al 2. Además se añaden estadisticas y links de estas</td>
 </tr>
 
 </table>
