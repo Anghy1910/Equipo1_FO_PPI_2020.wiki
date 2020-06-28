@@ -1,6 +1,10 @@
 # <b>Bonhomía</b>
 <p>El nombre del proyecto es Bonhomía; esto significa la sencillez unida con la bondad en el carácter y viene del francés bon(bueno) homme(hombre)</p>
 
+## <b>Diagrama de espina de pescado</b>
+
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/DiagramaDePescado.png)
+
 ## <b>Descripción del problema</b>
 <p>El poco desarrollo de la inteligencia emocional en los jóvenes adultos y el mal manejo de las situaciones en la vida cotidiana respecto al control que tienen sobre sus emociones. Se da a causa de diferentes factores como el entorno, las situaciones y el comportamiento del individuo teniendo como resultado una reacción negativa o arrebatos emocionales generando conflictos constantes, malas relaciones interpersonales y una mala comunicación.</p>
 
@@ -8,10 +12,6 @@
 <p>Según medicina legal durante el primer trimestre de 2020 aumentaron casos de violencia de pareja siendo más de 10.000; además, un reporte de la radio nacional dijo que, en la primera semana de aislamiento, se recibieron 1.336 llamadas en la Linea Purpura y en abril, por violencia intrafamiliar se recibieron 2.018, la mayoría en Medellín.</p>
 
 <p>Ademas, personas de 12 a 59 años por su poca inteligencia emocional llevan a casos de estrés y ansiedad en estos grupos.La población de 18 a 33 años,alcanza niveles de estrés de 5,4 de 1 a 10 cuando lo saludable es 3,6 máximo.APA reveló que asuntos de más estrés son el trabajo(76%),dinero(63%) y relaciones personales(59%). También, la OMS declaró una necesidad alta de salud mental durante la pandemia; la directora de salud mental OMS, Devora Kestel dijo que aumentaron las personas con problemas de salud mental y la tasa de suicidios y es que el aislamiento preventivo influye mucho en el manejo de las emociones ya que, según un estudio de la revista Science el aislamiento social está asociado con un mayor impacto negativo, estando por encima de beber y fumar.<p>
-
-## <b>Diagrama de espina de pescado</b>
-
-![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/DiagramaDePescado.png)
 
 ## <b>Identificación de los interesados</b>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramainteresados.png)
