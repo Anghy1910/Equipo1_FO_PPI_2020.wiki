@@ -62,10 +62,9 @@
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1. El usuario/administrador pone la dirección/da clic al hipervínculo de la página y llega a la pantalla principal</p>
-<p>2. En la página principal puede observar la información acerca de la inteligencia emocional, el objetivo del proyecto, 
-      la información de sus desarrolladores y el botón para registrarse y log in</p>
-<p>3. Puede dar clic al botón registrarse para llenar el formulario de registro y luego ingresar con su cuenta</p>
+  <td><p>1. El usuario/administrador pone la dirección/da clic al hipervínculo de la página y llega a la pantalla principal. El sistema abre la página inicial</p>
+<p>2. El usuario observa la página principal con información acerca de la inteligencia emocional, el objetivo del proyecto, la información de sus desarrolladores y el botón para registrarse y log in. El sistema le muestra toda la información de la página de inicio</p>
+<p>3. El usuario puede dar clic al botón registrarse para llenar el formulario de registro y luego ingresar con su cuenta. El sistema cuando el usuario de clic al botón registrarse lo llevara al formulario de registro</p>
 </td>
 </tr>
 <tr>
@@ -104,11 +103,10 @@
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1. Dar clic al botón registrarse</p>
-<p>2. Rellenar todos los campos pedidos en el formulario</p>
-<p>3. Ver ventana emergente con mensaje de verificación</p>
-<p>4. Dar aceptar en la ventana emergente</p>
-<p>5. Guardar registro con éxito</p>
+  <td><p>1. El usuario da clic al botón registrarse. El sistema lo lleva al formulario de registro</p>
+<p>2. El usuario rellena todos los campos pedidos en el formulario. El sistema verifica que haya llenado todos los campos</p>
+<p>3. El sistema despliega la ventana emergente. El usuario verá una ventana emergente con mensaje de verificación.</p>
+<p>4. El usuario da en aceptar en la ventana emergente. El sistema guarda el registro con éxito</p>
 </td>
 </tr>
 <tr>
@@ -148,10 +146,10 @@
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1. Haberse registrado correctamente</p>
-<p>2. Ver la encuesta luego del registro</p>
-<p>3. Rellenar todos los campos pedidos por la encuesta</p>
-<p>4. Enviar encuesta correctamente</p>
+  <td><p>1. El usuario se registró correctamente. El sistema guarda su registro y datos</p>
+<p>2. El sistema muestra el formulario de encuesta. Al usuario le aparece la encuesta luego del registro</p>
+<p>3. El usuario rellena todos los campos pedidos por la encuesta. El sistema confirma que todos los campos estén llenos</p>
+<p>4. El usuario envía la encuesta correctamente. El sistema procesa la información </p>
 </td>
 </tr>
 <tr>
@@ -188,10 +186,10 @@
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1. Ingresar con usuario y contraseña</p>
-<p>2. Ir a la sección de actividades</p>
-<p>3. Escoger el tipo de actividad que le gustaría realizar/que se le fue sugerida</p>
-<p>4. Realizar la actividad</p>
+  <td><p>1. El usuario ingresa con usuario y contraseña. El sistema verifica la información</p>
+<p>2. El usuario se dirige a la sección de actividades. El sistema le muestra la ventana de actividades</p>
+<p>3. El usuario escoge el tipo de actividad que le gustaría realizar/que se le fue sugerida. El sistema le muestra la actividad escogida</p>
+<p>4. El usuario realiza la actividad. El sistema guarda la información de la actividad realizada</p>
 </td>
 </tr>
 <tr>
@@ -229,9 +227,9 @@
 </tr>
 <tr>
   <td><b>Descripción</b></td>
-  <td><p>1. Inicia sesión</p>
-<p>2. Va a la pantalla de reporte</p>
-<p>3. Ve las estadísticas según la información recolectada por el sistema</p>
+  <td><p>1. El usuario inicia sesión. El sistema verifica la información</p>
+<p>2. El usuario va a la pantalla de reporte. El sistema le despliega la ventana de informe</p>
+<p>3. El sistema le muestra la información recolectada. El usuario ve las estadísticas según la información recolectada por el sistema</p>
 </td>
 </tr>
 <tr>
