@@ -74,13 +74,13 @@
 </tr>
 
 <tr>
-  <td>28/06/2020</td>
+  <td>24/06/2020</td>
   <td>Equipo PPI</td>
   <td>Se añade corrección de diagrama de pescado a consejo del asesor y se cambia informacion que estaba en el cuadrante 1 y no pertenecia a este al 2. Además se añaden estadisticas y links de estas</td>
 </tr>
 
 <tr>
-  <td>24/06/2020</td>
+  <td>28/06/2020</td>
   <td>Equipo PPI</td>
   <td>Se corrige los objetivos de la descripción de los interesados a consejo del asesor y, se corrige la descripción de los casos de uso a consejo del profe Santiago</td>
 </tr>
