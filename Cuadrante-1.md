@@ -41,7 +41,7 @@
 </tr>
 <tr>
   <td><b>Responsabilidades</b></td>
-  <td>Hacer un uso adecuado de la aplicación web para mejorar su capacidad de controlar las emociones y tener una mejor convivencia con las personas.</td>
+  <td>Hacer un uso adecuado de la aplicación web. </td>
 </tr>
 <tr>
   <td><b>Conocimientos</b></td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>Es el usuario final, por lo tanto, el sistema debe cumplir lo planteado (requisitos y sus objetivos)</td>
+  <td>Mejorar su capacidad de controlar las emociones para tener una mejor convivencia con las personas.</td>
 </tr>
 </table>
 
@@ -92,7 +92,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>Son los encargados de aprobar el proyecto y de que el aplicativo cumpla con los requisitos, sus objetivos y que sus entregas se de en el tiempo acordado</td>
+  <td>Revisar y aprobar el proyecto para que el aplicativo cumpla con los requisitos, sus objetivos y sus entregas </td>
 </tr>
 </table>
 
@@ -131,7 +131,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>Al ser los proveedores de información verídica se debe garantizar que el aplicativo web no contenga información falsa o de dudosa procedencia</td>
+  <td>Garantizar que el aplicativo web no contenga información falsa o de dudosa procedencia al ser los proveedores de información verídica. </td>
 </tr>
 </table>
 
@@ -170,7 +170,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>Estos dan una crítica del aplicativo por lo tanto el proyecto debe estar terminado y, se les debe dar a conocer los fundamentos y/o argumentos que utilizo el proyecto para su realización</td>
+  <td>Dar aportes y críticas del aplicativo basado en experiencias reales para que el público lo conozca </td>
 </tr>
 </table>
 
@@ -209,7 +209,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>El aplicativo web debe estar, como mínimo, terminado en su parte funcional y que sea considerado seguro</td>
+  <td>Revisar la seguridad y parte funcional del aplicativo para que sea seguro </td>
 </tr>
 </table>
 
@@ -248,7 +248,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>El aplicativo web debe ser excelente y atraer la atención del público objetivo</td>
+  <td>Revisar y conocer el aplicativo web para ver fallas, posibles mejoras y otras soluciones</td>
 </tr>
 </table>
 
@@ -287,7 +287,7 @@
 </tr>
 <tr>
   <td><b>Objetivos</b></td>
-  <td>El aplicativo web debe cumplir con su funcionalidad y atraer la atención del público objetivo</td>
+  <td>Implementar el aplicativo web con su personal interno para un mejor ambiente</td>
 </tr>
 </table>
 
