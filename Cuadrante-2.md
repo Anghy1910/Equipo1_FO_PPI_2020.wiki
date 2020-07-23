@@ -1,3 +1,318 @@
+## <b>Descripción de los interesados</b>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Jóvenes adultos</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Usuario</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Usuario registrado</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo ingresado por el usuario</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Hacer un uso adecuado de la aplicación web. </td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>El interesado tiene la capacidad de utilizar plataformas web</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Dependiente del usuario</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Mejorar su capacidad de controlar las emociones para tener una mejor convivencia con las personas.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Profesores - Asesores</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Vigilar que el proyecto se desarrolle bajo los parámetros de la institución y dar las bases de aprendizajes a los desarrolladores</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Supervisores</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo/número del profesor</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Enseñar las bases de aprendizaje a los desarrolladores para el correcto progreso del proyecto; además, supervisa que este proyecto se encuentre dentro de los parámetros de la institución </td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos en desarrollo de aplicativos webs, estrategias de aprendizaje y gestión de proyectos</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Horarios de clase</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Revisar y aprobar el proyecto para que el aplicativo cumpla con los requisitos, sus objetivos y sus entregas </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Campo de la salud enfocado en psicología</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Proveer la información del proyecto con bases científicas</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Bases de la información</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Tener información con fundamentos verídicos que soporten las bases del proyecto </td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos respecto al área de la psicología humana</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>24/7</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Garantizar que el aplicativo web no contenga información falsa o de dudosa procedencia al ser los proveedores de información verídica. </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Medios de comunicación que hablan de la salud</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Dar a conocer y criticar el aplicativo</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Media</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Mostrar el aplicativo y sus funciones</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas, redes </td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Debe conocer el aplicativo web y haberlo usado para posteriormente dar una crítica acerca de este; además, no debe dar información errónea del proyecto</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos del aplicativo web (de que trata, como funciona) y de otros aplicativos similares</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende del medio</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Dar aportes y críticas del aplicativo basado en experiencias reales para que el público lo conozca </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Hackers</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Atacar vulnerabilidades en el sistema</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Baja</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Usuario anónimo</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Desconocido/Dado por la persona</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Identificar y atacar las vulnerabilidades en el sistema del aplicativo web</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos en el desarrollo de aplicativos webs y en ciberseguridad</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende del individuo</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Revisar la seguridad y parte funcional del aplicativo para que sea seguro </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Competencia</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Generar un aplicativo mejor</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Media</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Competidor</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Realizar algo mejor al aplicativo sin fraudes ni plagio, además, ser una competencia sana</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos del aplicativo web, en desarrollo de aplicativos, levantamiento de proyectos</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende de la competencia</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Revisar y conocer el aplicativo web para ver fallas, posibles mejoras y otras soluciones</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Instituciones educativas - Empresas</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Proporcionar el aplicativo a sus miembros</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Baja</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Posibles usuarios</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas, número</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Usar correctamente el aplicativo y brindarlo a sus miembros sin ánimo de lucro</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimiento acerca del aplicativo web, su funcionalidad y los beneficios</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende de los horarios en que se trabaja en la institución/empresa</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Implementar el aplicativo web con su personal interno para un mejor ambiente</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Desarrolladores</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Desarrollar el aplicativo</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Desarrollador, diseñador, programador</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, número</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Desarrollar el aplicativo bajo los parámetros brindados por la institución</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimiento acerca del aplicativo web, es decir, lo que quiere realizar, los requerimientos, como desarrollarlo, las bases que necesita y la información</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Todos los días de 8 am a 8 pm</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Tener los espacios propicios para el desarrollo adecuado del aplicativo</td>
+</tr>
+</table>
+
+
 ## <b>Levantamiento de requisitos </b>
 <b>Actores:Usuario<b>
 ### <b>Requisitos funcionales</b>
@@ -45,6 +360,163 @@
 > <p>o Ver reporte semanal</p>
 > <p>o Programar temporizador</p>
 > <p>o Responder encuesta evaluando sistema</p>
+
+## <b>Especificación de requisitos</b>
+
+### <b>• Especificación historias de usuario</b>
+
+<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
+<p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
+<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
+<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
+<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
+<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
+<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+
+### <b>• Criterios de aceptación</b>
+
+<p>1. * Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Comprobar la salida de audio del dispositivo</p>
+<p>* Tener conexión a internet</p>
+
+<p>2. * Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Escoger la estrategia que desea ver/hacer</p>
+
+<p>3.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Haber estado mínimamente una semana usando el aplicativo</p>
+<p>* Haber respondido las preguntas diarias</p>
+<p>* Haber empezado/realizado como mínimo una actividad</p>
+
+<p>4.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Tener registro de la hora en que entro el usuario</p>
+<p>* El usuario debe colocar cuanto durara el tiempo de trabajo y cuanto las pausas activas</p>
+
+<p>5.* Verificar que si este registrado y haya iniciado sesión</p>
+<p>* Tener conexión a internet</p>
+<p>* Estar registrado o registrarse con la cuenta del correo</p>
+<p>* Tener cuenta de correo</p>
+
+<p>6.* Registrarse</p>
+<p>* Leer la encuesta con detenimiento</p>
+<p>* Responder la encuesta</p>
+<p>* Guardar encuesta</p>
+
+<p>7.* Iniciar sesión </p>
+<p>* Responder sinceramente cuál es su estado de animo </p>
+<p>* Guardar la respuesta para reporte semanal</p>
+
+### <b>• Documentar pruebas de aceptación</b>
+
+<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que el usuario tiene internet </p>
+<p>E inicio sesión</p>
+<p>Cuando el usuario entre a la sección de música</p>
+<p>Entonces escogerá un tipo de música que quiere escuchar</p>
+<p>Y la canción que desea</p>
+<p>Y podrá escuchar música mientras este en el aplicativo</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que el usuario tenga internet</p>
+<p>E inicio sesión </p>
+<p>Y tenga la salida de audio mala</p>
+<p>Cuando el usuario ponga música</p>
+<p>Entonces se reproducirá la canción </p>
+<p>Y no se escuchará</p>
+
+<p>2. Como usuario quiero diversas estrategias lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que haya iniciado sesión</p>
+<p>Cuando haya escogido la actividad que quiere realizar</p>
+<p>Cuando haya escogido la actividad que quiere realizar</p>
+<p>Y hacerla </p>
+
+<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que haya iniciado sesión </p>
+<p>Y haya usado el aplicativo como mínimo una semana</p>
+<p>Y haya realizado mínimo una actividad</p>
+<p>Y haya respondido las preguntas diarias</p>
+<p>Cuando vaya a la sección de progreso</p>
+<p>Entonces podrá ver sus estadísticas de uso y progreso</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que haya iniciado sesión </p>
+<p>Cuando vaya a la sección de progreso</p>
+<p>Entonces no podrá ver sus estadísticas de uso y progreso</p>
+
+<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando vaya al apartado del temporizador</p>
+<p>Entonces podrá indicar su tiempo de trabajo y el tiempo de pausa activa</p>
+<p>Y tendrá una alarma/notificación según el tiempo indicado</p>
+
+<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que no se ha registrado</p>
+<p>Cuando vaya al formulario de registro</p>
+<p>Entonces podrá ingresar con su correo electrónico</p>
+<p>Y sincronizar la cuenta con este</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que ya se registro</p>
+<p>Cuando inicie sesión</p>
+<p>Entonces podrá ir a la sección configuración</p>
+<p>Y sincronizar con el correo electrónico </p>
+
+<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que ya se registro</p>
+<p>Y lo hizo exitosamente</p>
+<p>Cuando envié el registro</p>
+<p>Entonces podrá contestar una encuesta de información básica</p>
+<p>Y será sincero al responder</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que se registró exitosamente</p>
+<p>Cuando conteste la encuesta de forma errónea</p>
+<p>Entonces deberá corregirla</p>
+<p>Y enviarla </p>
+
+<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
+
+<b>• Escenario 1</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando este navegando por el aplicativo</p>
+<p>Entonces podrá responder cuál es su estado de ánimo actual</p>
+<p>Y enviarlo para tenerse en cuenta en el reporte semanal</p>
+
+<b>• Escenario 2</b>
+
+<p>Dado que inicio sesión </p>
+<p>Cuando este navegando por el aplicativo podrá responder cuál es su estado de animo</p>
+<p>Entonces no responderá </p>
+<p>Y se saldrá del aplicativo</p>
+
+### <b>Mapa de historias de usuario</b>
+
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
 
 ### <b>Diagrama casos de uso</b>
 
@@ -256,160 +728,3 @@
   <td>El usuario ve su progreso e identifica lo que ha hecho y sus actitudes a lo largo de la semana</td>
 </tr>
 </table>
-
-## <b>Especificación de requisitos</b>
-
-### <b>• Especificación historias de usuario</b>
-
-<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
-<p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
-<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
-<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
-<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
-<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
-<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
-
-### <b>• Criterios de aceptación</b>
-
-<p>1. * Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Comprobar la salida de audio del dispositivo</p>
-<p>* Tener conexión a internet</p>
-
-<p>2. * Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Escoger la estrategia que desea ver/hacer</p>
-
-<p>3.* Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Haber estado mínimamente una semana usando el aplicativo</p>
-<p>* Haber respondido las preguntas diarias</p>
-<p>* Haber empezado/realizado como mínimo una actividad</p>
-
-<p>4.* Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Tener registro de la hora en que entro el usuario</p>
-<p>* El usuario debe colocar cuanto durara el tiempo de trabajo y cuanto las pausas activas</p>
-
-<p>5.* Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Estar registrado o registrarse con la cuenta del correo</p>
-<p>* Tener cuenta de correo</p>
-
-<p>6.* Registrarse</p>
-<p>* Leer la encuesta con detenimiento</p>
-<p>* Responder la encuesta</p>
-<p>* Guardar encuesta</p>
-
-<p>7.* Iniciar sesión </p>
-<p>* Responder sinceramente cuál es su estado de animo </p>
-<p>* Guardar la respuesta para reporte semanal</p>
-
-### <b>• Documentar pruebas de aceptación</b>
-
-<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que el usuario tiene internet </p>
-<p>E inicio sesión</p>
-<p>Cuando el usuario entre a la sección de música</p>
-<p>Entonces escogerá un tipo de música que quiere escuchar</p>
-<p>Y la canción que desea</p>
-<p>Y podrá escuchar música mientras este en el aplicativo</p>
-
-<b>• Escenario 2</b>
-
-<p>Dado que el usuario tenga internet</p>
-<p>E inicio sesión </p>
-<p>Y tenga la salida de audio mala</p>
-<p>Cuando el usuario ponga música</p>
-<p>Entonces se reproducirá la canción </p>
-<p>Y no se escuchará</p>
-
-<p>2. Como usuario quiero diversas estrategias lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que haya iniciado sesión</p>
-<p>Cuando haya escogido la actividad que quiere realizar</p>
-<p>Cuando haya escogido la actividad que quiere realizar</p>
-<p>Y hacerla </p>
-
-<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que haya iniciado sesión </p>
-<p>Y haya usado el aplicativo como mínimo una semana</p>
-<p>Y haya realizado mínimo una actividad</p>
-<p>Y haya respondido las preguntas diarias</p>
-<p>Cuando vaya a la sección de progreso</p>
-<p>Entonces podrá ver sus estadísticas de uso y progreso</p>
-
-<b>• Escenario 2</b>
-
-<p>Dado que haya iniciado sesión </p>
-<p>Cuando vaya a la sección de progreso</p>
-<p>Entonces no podrá ver sus estadísticas de uso y progreso</p>
-
-<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que inicio sesión </p>
-<p>Cuando vaya al apartado del temporizador</p>
-<p>Entonces podrá indicar su tiempo de trabajo y el tiempo de pausa activa</p>
-<p>Y tendrá una alarma/notificación según el tiempo indicado</p>
-
-<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que no se ha registrado</p>
-<p>Cuando vaya al formulario de registro</p>
-<p>Entonces podrá ingresar con su correo electrónico</p>
-<p>Y sincronizar la cuenta con este</p>
-
-<b>• Escenario 2</b>
-
-<p>Dado que ya se registro</p>
-<p>Cuando inicie sesión</p>
-<p>Entonces podrá ir a la sección configuración</p>
-<p>Y sincronizar con el correo electrónico </p>
-
-<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que ya se registro</p>
-<p>Y lo hizo exitosamente</p>
-<p>Cuando envié el registro</p>
-<p>Entonces podrá contestar una encuesta de información básica</p>
-<p>Y será sincero al responder</p>
-
-<b>• Escenario 2</b>
-
-<p>Dado que se registró exitosamente</p>
-<p>Cuando conteste la encuesta de forma errónea</p>
-<p>Entonces deberá corregirla</p>
-<p>Y enviarla </p>
-
-<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
-
-<b>• Escenario 1</b>
-
-<p>Dado que inicio sesión </p>
-<p>Cuando este navegando por el aplicativo</p>
-<p>Entonces podrá responder cuál es su estado de ánimo actual</p>
-<p>Y enviarlo para tenerse en cuenta en el reporte semanal</p>
-
-<b>• Escenario 2</b>
-
-<p>Dado que inicio sesión </p>
-<p>Cuando este navegando por el aplicativo podrá responder cuál es su estado de animo</p>
-<p>Entonces no responderá </p>
-<p>Y se saldrá del aplicativo</p>
-
-### <b>Mapa de historias de usuario</b>
-
-![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
