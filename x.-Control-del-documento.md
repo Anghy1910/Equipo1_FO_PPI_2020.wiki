@@ -84,4 +84,10 @@
   <td>Equipo PPI</td>
   <td>Se corrige los objetivos de la descripción de los interesados a consejo del asesor y, se corrige la descripción de los casos de uso a consejo del profe Santiago</td>
 </tr>
+
+<tr>
+  <td>23/07/2020</td>
+  <td>Equipo PPI</td>
+  <td>Se organiza información del cuadrante y se añade imágenes del prototipo sucio en papel y enlace del (por ahora) prototipo de baja fidelidad</td>
+</tr>
 </table>
