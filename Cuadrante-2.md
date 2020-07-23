@@ -21,6 +21,10 @@
 ### <p>Progreso del usuario</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Progreso.jpeg)
 
+## <b>Prototipo de baja fidelidad</b>
+
+<p>https://marvelapp.com/prototype/77ed0ca</p>
+
 ## <b>Descripción de los interesados</b>
 
 <table>
