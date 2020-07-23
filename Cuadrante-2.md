@@ -23,7 +23,7 @@
 
 ## <b>Prototipo de baja fidelidad</b>
 
-<p>https://marvelapp.com/prototype/77ed0ca</p>
+https://marvelapp.com/prototype/77ed0ca
 
 ## <b>Descripción de los interesados</b>
 
