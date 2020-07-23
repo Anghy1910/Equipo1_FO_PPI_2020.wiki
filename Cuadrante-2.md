@@ -1,3 +1,15 @@
+## <b>Prototipo sucio (En papel)</b>
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagInicio.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagInicio2.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Registro.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Encuesta.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/InicioSesion.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagInicioRegistrados.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PreguntaDiaria.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagActividades.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Perfil.jpeg)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Progreso.jpeg)
+
 ## <b>Descripción de los interesados</b>
 
 <table>
@@ -312,55 +324,6 @@
 </tr>
 </table>
 
-
-## <b>Levantamiento de requisitos </b>
-<b>Actores:Usuario<b>
-### <b>Requisitos funcionales</b>
-> <p>o Los jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
-> <p>o Preguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
-> <p>o Las personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
-> <p>o Estrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
-> <p>o Reporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
-> <p>o Test del usuario después de registrarse para ver su estado de ánimo.</p>
-> <p>o Diversas opciones de música para el usuario y que se sienta cómodo.</p>
-> <p>o Preguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
-> <p>o Mensajes emergentes con recordatorios, tips y mensajes positivos.</p>
-> <p>o Temporizador para realizar actividades y pausas activas colocados por el usuario.</p>
-> <p>o Sincronizar con otra aplicación para eventos importantes del usuario.</p>
-
-### <b>Requisitos no funcionales</b>
-> <p>o Aplicación dinámica y fácil de usar.</p>
-> <p>o Interfaz del usuario con colores suaves y amigables.</p>
-> <p>o Trato de la app al usuario que le resulte familiar.</p>
-> <p>o Buena seguridad de los datos.</p>
-> <p>o Interfaz con poco texto</p>
-
-### <b>Como se va a hacer</b>
-> <p>o Aprendizaje autónomo de la IA.</p>
-> <p>o Usar base de datos para almacenar las respuestas del usuario.</p>
-
-## <b>Casos de uso</b>
-
-### <b>• Actores</b>
-
-> <p>o Usuarios registrados </p>
-> <p>o Usuarios no registrados</p>
-> <p>o Administrador</p>
-> <p>o Sistema</p>
-
-### <b>• Casos de uso</b>
-> <p>o Ver página principal </p>
-> <p>o Realizar registro </p>
-> <p>o Realizar Log in</p>
-> <p>o Responder encuesta inicial </p>
-> <p>o Responder las preguntas diarias </p>
-> <p>o Realizar actividades interactivas </p>
-> <p>o Ir a otra sección </p>
-> <p>o Ver Tips/mensajes positivos</p>
-> <p>o Ver reporte semanal</p>
-> <p>o Programar temporizador</p>
-> <p>o Responder encuesta evaluando sistema</p>
-
 ## <b>Especificación de requisitos</b>
 
 ### <b>• Especificación historias de usuario</b>
@@ -518,7 +481,53 @@
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
 
-### <b>Diagrama casos de uso</b>
+## <b>Levantamiento de requisitos </b>
+<b>Actores:Usuario<b>
+### <b>Requisitos funcionales</b>
+> <p>o Los jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
+> <p>o Preguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
+> <p>o Las personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
+> <p>o Estrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
+> <p>o Reporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
+> <p>o Test del usuario después de registrarse para ver su estado de ánimo.</p>
+> <p>o Diversas opciones de música para el usuario y que se sienta cómodo.</p>
+> <p>o Preguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
+> <p>o Mensajes emergentes con recordatorios, tips y mensajes positivos.</p>
+> <p>o Temporizador para realizar actividades y pausas activas colocados por el usuario.</p>
+> <p>o Sincronizar con otra aplicación para eventos importantes del usuario.</p>
+
+### <b>Requisitos no funcionales</b>
+> <p>o Aplicación dinámica y fácil de usar.</p>
+> <p>o Interfaz del usuario con colores suaves y amigables.</p>
+> <p>o Trato de la app al usuario que le resulte familiar.</p>
+> <p>o Buena seguridad de los datos.</p>
+> <p>o Interfaz con poco texto</p>
+
+### <b>Como se va a hacer</b>
+> <p>o Aprendizaje autónomo de la IA.</p>
+> <p>o Usar base de datos para almacenar las respuestas del usuario.</p>
+
+## <b>Casos de uso</b>
+
+### <b>• Actores</b>
+
+> <p>o Usuarios registrados </p>
+> <p>o Usuarios no registrados</p>
+> <p>o Administrador</p>
+> <p>o Sistema</p>
+
+### <b>• Casos de uso</b>
+> <p>o Ver página principal </p>
+> <p>o Realizar registro </p>
+> <p>o Realizar Log in</p>
+> <p>o Responder encuesta inicial </p>
+> <p>o Responder las preguntas diarias </p>
+> <p>o Realizar actividades interactivas </p>
+> <p>o Ir a otra sección </p>
+> <p>o Ver Tips/mensajes positivos</p>
+> <p>o Ver reporte semanal</p>
+> <p>o Programar temporizador</p>
+> <p>o Responder encuesta evaluando sistema</p>
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramacasosdeuso.png)
 ### <b>Especificación casos de uso</b>
