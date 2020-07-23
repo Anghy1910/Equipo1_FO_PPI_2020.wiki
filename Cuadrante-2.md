@@ -27,6 +27,71 @@ https://marvelapp.com/prototype/77ed0ca
 
 ## <b>Especificación de requisitos</b>
 
+<table>
+<tr>
+  <td><strong><b>Historias de usuario</b></strong></td>
+  <td><strong><b>Criterios de aceptación</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Comprobar la salida de audio del dispositivo</p>
+      <p>* Tener conexión a internet</p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Tener conexión a internet</p>
+      <p>* Escoger la estrategia que desea ver/hacer</p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Tener conexión a internet</p>
+      <p>* Haber estado mínimamente una semana usando el aplicativo</p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Comprobar la salida de audio del dispositivo</p>
+      <p>* Tener conexión a internet</p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Comprobar la salida de audio del dispositivo</p>
+      <p>* Tener conexión a internet</p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Comprobar la salida de audio del dispositivo</p>
+      <p>* Tener conexión a internet</p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p></td>
+  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
+      <p>* Comprobar la salida de audio del dispositivo</p>
+      <p>* Tener conexión a internet</p>
+  </td>
+</tr>
+
+</table>
+
+
 ### <b>• Especificación historias de usuario</b>
 
 <p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
@@ -39,38 +104,9 @@ https://marvelapp.com/prototype/77ed0ca
 
 ### <b>• Criterios de aceptación</b>
 
-<p>1. * Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Comprobar la salida de audio del dispositivo</p>
-<p>* Tener conexión a internet</p>
+<b>Especificación de historias de usuario</b>
 
-<p>2. * Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Escoger la estrategia que desea ver/hacer</p>
 
-<p>3.* Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Haber estado mínimamente una semana usando el aplicativo</p>
-<p>* Haber respondido las preguntas diarias</p>
-<p>* Haber empezado/realizado como mínimo una actividad</p>
-
-<p>4.* Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Tener registro de la hora en que entro el usuario</p>
-<p>* El usuario debe colocar cuanto durara el tiempo de trabajo y cuanto las pausas activas</p>
-
-<p>5.* Verificar que si este registrado y haya iniciado sesión</p>
-<p>* Tener conexión a internet</p>
-<p>* Estar registrado o registrarse con la cuenta del correo</p>
-<p>* Tener cuenta de correo</p>
-
-<p>6.* Registrarse</p>
-<p>* Leer la encuesta con detenimiento</p>
-<p>* Responder la encuesta</p>
-<p>* Guardar encuesta</p>
-
-<p>7.* Iniciar sesión </p>
-<p>* Responder sinceramente cuál es su estado de animo </p>
-<p>* Guardar la respuesta para reporte semanal</p>
 
 ### <b>Mapa de historias de usuario</b>
 
