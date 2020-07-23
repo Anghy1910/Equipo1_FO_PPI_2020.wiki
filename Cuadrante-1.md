@@ -16,6 +16,320 @@
 ## <b>Identificación de los interesados</b>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Diagramainteresados.png)
 
+## <b>Descripción de los interesados</b>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Jóvenes adultos</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Usuario</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Usuario registrado</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo ingresado por el usuario</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Hacer un uso adecuado de la aplicación web. </td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>El interesado tiene la capacidad de utilizar plataformas web</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Dependiente del usuario</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Mejorar su capacidad de controlar las emociones para tener una mejor convivencia con las personas.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Profesores - Asesores</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Vigilar que el proyecto se desarrolle bajo los parámetros de la institución y dar las bases de aprendizajes a los desarrolladores</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Supervisores</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo/número del profesor</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Enseñar las bases de aprendizaje a los desarrolladores para el correcto progreso del proyecto; además, supervisa que este proyecto se encuentre dentro de los parámetros de la institución </td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos en desarrollo de aplicativos webs, estrategias de aprendizaje y gestión de proyectos</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Horarios de clase</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Revisar y aprobar el proyecto para que el aplicativo cumpla con los requisitos, sus objetivos y sus entregas </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Campo de la salud enfocado en psicología</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Proveer la información del proyecto con bases científicas</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Bases de la información</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Tener información con fundamentos verídicos que soporten las bases del proyecto </td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos respecto al área de la psicología humana</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>24/7</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Garantizar que el aplicativo web no contenga información falsa o de dudosa procedencia al ser los proveedores de información verídica. </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Medios de comunicación que hablan de la salud</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Dar a conocer y criticar el aplicativo</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Media</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Mostrar el aplicativo y sus funciones</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas, redes </td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Debe conocer el aplicativo web y haberlo usado para posteriormente dar una crítica acerca de este; además, no debe dar información errónea del proyecto</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos del aplicativo web (de que trata, como funciona) y de otros aplicativos similares</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende del medio</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Dar aportes y críticas del aplicativo basado en experiencias reales para que el público lo conozca </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Hackers</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Atacar vulnerabilidades en el sistema</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Baja</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Usuario anónimo</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Desconocido/Dado por la persona</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Identificar y atacar las vulnerabilidades en el sistema del aplicativo web</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos en el desarrollo de aplicativos webs y en ciberseguridad</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende del individuo</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Revisar la seguridad y parte funcional del aplicativo para que sea seguro </td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Competencia</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Generar un aplicativo mejor</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Media</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Competidor</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Realizar algo mejor al aplicativo sin fraudes ni plagio, además, ser una competencia sana</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimientos del aplicativo web, en desarrollo de aplicativos, levantamiento de proyectos</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende de la competencia</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Revisar y conocer el aplicativo web para ver fallas, posibles mejoras y otras soluciones</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Instituciones educativas - Empresas</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Proporcionar el aplicativo a sus miembros</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Baja</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Posibles usuarios</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, portales, paginas, número</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Usar correctamente el aplicativo y brindarlo a sus miembros sin ánimo de lucro</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimiento acerca del aplicativo web, su funcionalidad y los beneficios</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Depende de los horarios en que se trabaja en la institución/empresa</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Implementar el aplicativo web con su personal interno para un mejor ambiente</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre</b></td>
+  <td>Desarrolladores</td>
+</tr>
+<tr>
+  <td><b>Función</b></td>
+  <td>Desarrollar el aplicativo</td>
+</tr>
+<tr>
+  <td><b>Relevancia</b></td>
+  <td>Alta</td>
+</tr>
+<tr>
+  <td><b>Rol en el sistema</b></td>
+  <td>Desarrollador, diseñador, programador</td>
+</tr>
+<tr>
+  <td><b>Contacto</b></td>
+  <td>Correo, número</td>
+</tr>
+<tr>
+  <td><b>Responsabilidades</b></td>
+  <td>Desarrollar el aplicativo bajo los parámetros brindados por la institución</td>
+</tr>
+<tr>
+  <td><b>Conocimientos</b></td>
+  <td>Debe tener conocimiento acerca del aplicativo web, es decir, lo que quiere realizar, los requerimientos, como desarrollarlo, las bases que necesita y la información</td>
+</tr>
+<tr>
+  <td><b>Disponibilidad</b></td>
+  <td>Todos los días de 8 am a 8 pm</td>
+</tr>
+<tr>
+  <td><b>Objetivos</b></td>
+  <td>Tener los espacios propicios para el desarrollo adecuado del aplicativo</td>
+</tr>
+</table>
+
 ## <b>Visión</b>
 <p>Es un proyecto dirigido a los jóvenes adultos, en el cual se ha identificado que estos presentan un déficit en el desarrollo de su inteligencia emocional. Este se llama Bonhomía y es un aplicativo web que permitirá que el individuo desarrolle la capacidad de reconocer sus emociones y saber expresarlas; de esta forma le será posible tomar mejores decisiones en su vida cotidiana. A diferencia de los otros aplicativos que se centran en un método de enseñanza poco didáctico nuestra aplicación web busca ser un método lúdico, con diferentes estrategias para lograr su objetivo apoyándose en lo visual.</p>
 
