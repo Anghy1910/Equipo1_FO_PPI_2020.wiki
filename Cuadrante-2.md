@@ -1,13 +1,24 @@
 ## <b>Prototipo sucio (En papel)</b>
+
+### <p>Página de inicio</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagInicio.jpeg)
+### <p>Página de inicio 2</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagInicio2.jpeg)
+### <p>Página de registro</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Registro.jpeg)
+### <p>Encuesta</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Encuesta.jpeg)
+### <p>Inicio de sesión</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/InicioSesion.jpeg)
+### <p>Inicio para usuarios registrados que iniciaron sesión</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagInicioRegistrados.jpeg)
+### <p>Pregunta diaria</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PreguntaDiaria.jpeg)
+### <p>Página de actividades</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/PagActividades.jpeg)
+### <p>Perfil del usuario</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Perfil.jpeg)
+### <p>Progreso del usuario</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Progreso.jpeg)
 
 ## <b>Descripción de los interesados</b>
