@@ -88,23 +88,6 @@ https://marvelapp.com/prototype/77ed0ca
 
 </table>
 
-
-### <b>• Especificación historias de usuario</b>
-
-<p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p>
-<p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p>
-<p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p>
-<p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p>
-<p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p>
-<p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p>
-<p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p>
-
-### <b>• Criterios de aceptación</b>
-
-<b>Especificación de historias de usuario</b>
-
-
-
 ### <b>Mapa de historias de usuario</b>
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
