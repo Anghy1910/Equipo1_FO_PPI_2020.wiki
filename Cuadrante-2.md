@@ -35,57 +35,54 @@ https://marvelapp.com/prototype/77ed0ca
 
 <tr>
   <td><p>1. Como usuario quiero tener opciones para escuchar música y así mejorar mi estado de ánimo progresando en mi inteligencia emocional</p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Comprobar la salida de audio del dispositivo</p>
-      <p>* Tener conexión a internet</p>
+  <td><p>* Tener canciones</p>
+      <p>* Tener un reproductor</p>
+      <p>* Tener derechos de las canciones usadas</p>
   </td>
 </tr>
 
 <tr>
   <td><p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Tener conexión a internet</p>
-      <p>* Escoger la estrategia que desea ver/hacer</p>
+  <td><p>* Tener varias actividades para escoger </p>
+      <p>* Tener diferentes categorías de actividades</p>
+      <p>* Guardar la actividad terminada para el informe </p>
   </td>
 </tr>
 
 <tr>
   <td><p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Tener conexión a internet</p>
-      <p>* Haber estado mínimamente una semana usando el aplicativo</p>
+  <td><p>* Tener una pregunta diaria sobre las emociones</p>
+      <p>* Guardar el progreso de las actividades </p>
+      <p>* Guardar la respuesta del estado de animo </p>
   </td>
 </tr>
 
 <tr>
   <td><p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Comprobar la salida de audio del dispositivo</p>
-      <p>* Tener conexión a internet</p>
+  <td><p>* Tener registro de la hora que entro al aplicativo</p>
+      <p>* Dar la elección al usuario de poder poner un tiempo de trabajo y uno de pausas activas</p>
+      <p>* Tener la opción de pausar y reanudar el temporizador </p>
   </td>
 </tr>
 
 <tr>
   <td><p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Comprobar la salida de audio del dispositivo</p>
-      <p>* Tener conexión a internet</p>
+  <td><p>* Tener la opción de sincronizar con Google y Facebook </p>
   </td>
 </tr>
 
 <tr>
   <td><p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Comprobar la salida de audio del dispositivo</p>
-      <p>* Tener conexión a internet</p>
+  <td><p>* Guardar respuestas</p>
+      <p>* Tener preguntas relacionadas a la inteligencia emocional </p>
+      <p>* Tener preguntas que personalicen el aplicativo </p>
   </td>
 </tr>
 
 <tr>
   <td><p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p></td>
-  <td><p>* Verificar que si este registrado y haya iniciado sesión</p>
-      <p>* Comprobar la salida de audio del dispositivo</p>
-      <p>* Tener conexión a internet</p>
+  <td><p>* Tener una pregunta diaria sobre el estado de animo </p>
+      <p>* Guardar la respuesta a la pregunta diaria </p>
   </td>
 </tr>
 
