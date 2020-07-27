@@ -115,5 +115,4 @@ https://marvelapp.com/prototype/77ed0ca
 > <p>o Interfaz con poco texto</p>
 
 ### <b>Como se va a hacer</b>
-> <p>o Aprendizaje autónomo de la IA.</p>
 > <p>o Usar base de datos para almacenar las respuestas del usuario.</p>
