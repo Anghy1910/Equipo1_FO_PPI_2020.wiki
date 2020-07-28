@@ -50,7 +50,16 @@ https://marvelapp.com/prototype/77ed0ca
 </tr>
 
 <tr>
-  <td><p>3. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p></td>
+  <td><p>3. Como usuario administrador quiero añadir actividades y música para dar nuevas posibilidades de mejorar la inteligencia emocional a los usuarios</p></td>
+  <td><p>* Opciones para subir</p>
+      <p>* Tener el tipo de usuario administrador</p>
+      <p>* Poder decir que categoría es, sea actividad o música</p>
+      <p>* Pasar por un filtro donde los desarrolladores permitan subirla o no </p>
+  </td>
+</tr>
+
+<tr>
+  <td><p>4. Como usuario deseo ver el registro de mi estado de ánimo y lo realizado para ver mi progreso </p></td>
   <td><p>* Tener una pregunta diaria sobre las emociones</p>
       <p>* Guardar el progreso de las actividades </p>
       <p>* Guardar la respuesta del estado de animo </p>
@@ -58,7 +67,7 @@ https://marvelapp.com/prototype/77ed0ca
 </tr>
 
 <tr>
-  <td><p>4. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p></td>
+  <td><p>5. Como usuario quiero tener un temporizador para tener pausas activas y descansar y mejorar mi inteligencia emocional</p></td>
   <td><p>* Tener registro de la hora que entro al aplicativo</p>
       <p>* Dar la elección al usuario de poder poner un tiempo de trabajo y uno de pausas activas</p>
       <p>* Tener la opción de pausar y reanudar el temporizador </p>
@@ -66,13 +75,13 @@ https://marvelapp.com/prototype/77ed0ca
 </tr>
 
 <tr>
-  <td><p>5. Como usuario quiero poder sincronizar mi cuenta con mi correo para una experiencia más personalizada</p></td>
+  <td><p>6. Como usuario quiero poder registrarme con mi correo o facebook para una experiencia más personalizada</p></td>
   <td><p>* Tener la opción de sincronizar con Google y Facebook </p>
   </td>
 </tr>
 
 <tr>
-  <td><p>6. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p></td>
+  <td><p>7. Como usuario quiero una encuesta inicial para una experiencia más personalizada</p></td>
   <td><p>* Guardar respuestas</p>
       <p>* Tener preguntas relacionadas a la inteligencia emocional </p>
       <p>* Tener preguntas que personalicen el aplicativo </p>
@@ -80,7 +89,7 @@ https://marvelapp.com/prototype/77ed0ca
 </tr>
 
 <tr>
-  <td><p>7. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p></td>
+  <td><p>8. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p></td>
   <td><p>* Tener una pregunta diaria sobre el estado de animo </p>
       <p>* Guardar la respuesta a la pregunta diaria </p>
   </td>
