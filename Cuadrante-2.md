@@ -101,6 +101,156 @@ https://marvelapp.com/prototype/77ed0ca
 
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
 
+# <b>Metodología OOUX</b>
+
+<table>
+<tr>
+  <td><strong><b>Objeto</b></strong></td>
+  <td><strong><b>Contenido</b></strong></td>
+  <td><strong><b>Metadatos</b></strong></td>
+  <td><strong><b>Acciones</b></strong></td>
+  <td><strong><b>Relacionado al objeto...</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>Usuario</p></td>
+  <td><p>* Nombre</p>
+      <p>* Correo</p>
+      <p>* Registro</p>
+      <p>* Inicio de sesión </p>
+      <p>* Perfil</p>
+  </td>
+  <td><p>* Nombre de usuario</p>
+      <p>* Foto de perfil</p>
+      <p>* Progreso</p>
+      <p>* Configuración </p>
+  </td>
+  <td><p>* Hacer actividades</p>
+      <p>* Ver progreso</p>
+      <p>* Elegir foto de perfil</p>
+      <p>* Cambiar fondo</p>
+      <p>* Responder preguntas diarias</p>
+  </td>
+  <td><p>Todos</p></td>
+</tr>
+
+<tr>
+  <td><p>Usuario administrador</p></td>
+  <td><p>* Nombre</p>
+      <p>* Correo</p>
+      <p>* Registro</p>
+      <p>* Inicio de sesión </p>
+      <p>* Perfil</p>
+  </td>
+  <td><p>* Nombre de usuario</p>
+      <p>* Foto de perfil</p>
+      <p>* Opción añadir actividad o música</p>
+      <p>* Configuración </p>
+  </td>
+  <td><p>* Subir actividades o música</p>
+      <p>* Elegir foto de perfil</p>
+  </td>
+  <td><p>Actividades lúdicas </p></td>
+      <p>Música </p></td>
+</tr>
+
+<tr>
+  <td><p>Estado de ánimo</p></td>
+  <td><p>* Emociones</p>
+  </td>
+  <td><p>* Pregunta diaria</p>
+  </td>
+  <td><p>* Escoger emoción </p>
+  </td>
+  <td><p>Progreso</p></td>
+</tr>
+
+<tr>
+  <td><p>Actividades lúdicas</p></td>
+  <td><p>* Arte</p>
+      <p>* Relajación</p>
+      <p>*Otras</p>
+  </td>
+  <td><p>* Nombre de la actividad</p>
+      <p>* Tipo de actividad</p>
+      <p>* Que busca fortalecer</p>
+  </td>
+  <td><p>* Escoger tipo de actividad</p>
+      <p>* Hacer la actividad </p>
+      <p>* Ver progreso de la actividad </p>
+  </td>
+  <td><p>Progreso</p></td>
+</tr>
+
+<tr>
+  <td><p>Música </p></td>
+  <td><p>* Reproductor</p>
+      <p>* Canciones</p>
+      <p>* Categorías  </p>
+  </td>
+  <td><p>* Nombre del autor</p>
+      <p>* Nombre de la canción</p>
+      <p>* Duración de la canción</p>
+  </td>
+  <td><p>* Escoger categoría </p>
+      <p>* Escoger canción </p>
+      <p>*Reproducir y/o pausar</p>
+      <p>* Cambiar canción</p>
+  </td>
+  <td><p>Actividades lúdicas </p></td>
+</tr>
+
+<tr>
+  <td><p>Progreso</p></td>
+  <td><p>* Graficas</p>
+      <p>* Reporte semanal</p>
+      <p>* Estadísticas </p>
+  </td>
+  <td><p>* Día </p>
+      <p>* Emoción </p>
+      <p>* Actividad</p>
+  </td>
+  <td><p>* Ver progreso semanal</p>
+  </td>
+  <td><p>Usuario</p>
+      <p>Actividades</p>
+      <p>Estado de ánimo</p></td>
+</tr>
+
+<tr>
+  <td><p>Temporizador</p></td>
+  <td><p>* Tiempo</p>
+  </td>
+  <td><p>* Tiempo recomendado</p>
+      <p>* Tiempo que puso el usuario</p>
+  </td>
+  <td><p>* Ver cuanto tiempo lleva en el aplicativo</p>
+      <p>* Ver tiempo de pausas activas </p>
+      <p>* Poner tiempo de pausa activa</p>
+  </td>
+  <td><p>Usuario</p></td>
+</tr>
+
+<tr>
+  <td><p>Encuesta</p></td>
+  <td><p>* Preguntas</p>
+  </td>
+  <td><p>* Rango de edad</p>
+      <p>* Como quieres que te llamen</p>
+  </td>
+  <td><p>* Responder encuesta</p>
+      <p>* Guardar encuesta</p></p></td>
+  <td><p>Usuario</p></td>
+</tr>
+
+</table>
+
+https://jamboard.google.com/d/1GHAnXHVi7do8tsexmq-yNO8_aNtMsWoZIKoGES7LL1c/edit?usp=sharing
+
+# <b>Flujo de tareas</b>
+
+https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?usp=sharing
+
 ## <b>Levantamiento de requisitos </b>
 <b>Actores:Usuario<b>
 ### <b>Requisitos funcionales</b>
