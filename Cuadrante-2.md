@@ -99,7 +99,7 @@ https://marvelapp.com/prototype/77ed0ca
 
 ### <b>Mapa de historias de usuario</b>
 
-![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/mapadehistoriasdeusuario.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/MapaDeUsuarios.png)
 
 # <b>Metodología OOUX</b>
 
