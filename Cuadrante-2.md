@@ -21,7 +21,7 @@
 ### <p>Progreso del usuario</p>
 ![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/Progreso.jpeg)
 
-## <b>Prototipo (en proceso)</b>
+## <b>Prototipo de alta fidelidad</b>
 
 https://marvelapp.com/prototype/77ed0ca
 
