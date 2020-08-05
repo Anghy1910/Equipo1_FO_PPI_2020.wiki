@@ -249,29 +249,12 @@ https://jamboard.google.com/d/1GHAnXHVi7do8tsexmq-yNO8_aNtMsWoZIKoGES7LL1c/edit?
 
 # <b>Flujo de tareas</b>
 
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/FlujoDeDatos1.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/FlujoDeDatos2.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/FlujoDeDatos3.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/FlujoDeDatos4.png)
+![](https://github.com/Anghy1910/Equipo1_FO_PPI2020/blob/master/imgdoc/FlujoDeDatos5.png)
+
 https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?usp=sharing
 
-## <b>Levantamiento de requisitos </b>
-<b>Actores:Usuario<b>
-### <b>Requisitos funcionales</b>
-> <p>o Los jóvenes y adultos necesitan desarrollar habilidades de sentir y expresarse positivamente y adecuado permitiendo tener mayor inteligencia emocional para mejorar las relaciones sociales.</p>
-> <p>o Preguntar al usuario unos días después del registro si trabaja, estudia o que hace para conocerlo.</p>
-> <p>o Las personas quieren mejorar su forma de afrontar las cosas de manera sencilla.</p>
-> <p>o Estrategias para mejorar el estado de ánimo (actividades lúdicas).</p>
-> <p>o Reporte semanal al usuario del progreso de sus estados de ánimo durante la semana.</p>
-> <p>o Test del usuario después de registrarse para ver su estado de ánimo.</p>
-> <p>o Diversas opciones de música para el usuario y que se sienta cómodo.</p>
-> <p>o Preguntas al usuario acerca de sus actividades para que se sienta en confianza.</p>
-> <p>o Mensajes emergentes con recordatorios, tips y mensajes positivos.</p>
-> <p>o Temporizador para realizar actividades y pausas activas colocados por el usuario.</p>
-> <p>o Sincronizar con otra aplicación para eventos importantes del usuario.</p>
 
-### <b>Requisitos no funcionales</b>
-> <p>o Aplicación dinámica y fácil de usar.</p>
-> <p>o Interfaz del usuario con colores suaves y amigables.</p>
-> <p>o Trato de la app al usuario que le resulte familiar.</p>
-> <p>o Buena seguridad de los datos.</p>
-> <p>o Interfaz con poco texto</p>
-
-### <b>Como se va a hacer</b>
-> <p>o Usar base de datos para almacenar las respuestas del usuario.</p>
