@@ -257,4 +257,55 @@ https://jamboard.google.com/d/1GHAnXHVi7do8tsexmq-yNO8_aNtMsWoZIKoGES7LL1c/edit?
 
 https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?usp=sharing
 
+#  <b>Validación Cuadrante #2</b>
 
+<table>
+<tr>
+  <td><strong><b>Nombre usuario</b></strong></td>
+  <td><strong><b>Cargo</b></strong></td>
+  <td><strong><b>Firma</b></strong></td>
+  <td><strong><b>¿Es clara la forma como el prototipo soluciona el problema?</b></strong></td>
+  <td><strong><b>¿Qué sugerencias tiene? ¿Es fácil de usar?</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>Katerin Aguirre </p></td>
+  <td><p>Estudiante</p></td>
+  <td><p>Katerin Aguirre</p></td>
+  <td><p>Si, es bastante amigable con los usuarios y tiene una forma intuitiva.</p></td>
+  <td><p>Me gustaría que quizá se implementara un tipo de letra diferente, no tan plana pero sin exagerar, que se siga entendiendo, los íconos y la interfaz está bien presentada y acorde a la temática que se quiere abordar, si es fácil de usar, sin embargo los íconos deberían tener el nombre de la interacción que tienen, por ejemplo el reloj, podría llamarse alarma pero otras personas lo pueden interpretar para configurar la hora, es decir puede ser ambiguo el significado de la imagen si no tiene un nombre, de resto todo está perfecto.</p></td>
+</tr>
+
+<tr>
+  <td><p>Alejandro Londoño (17 años)</p></td>
+  <td><p>Estudiante</p></td>
+  <td><p>Alejandro Londoño</p></td>
+  <td><p>El prototipo cuenta con diferentes alternativas de funcionamiento, dando a conocer claramente cuál es su funcionamiento y su adaptabilidad con sus usuarios</p></td>
+  <td><p>El prototipo presenta una interfaz muy intuitiva y se nota que puede ser personalizable para lograr una experiencia más agradable</p></td>
+</tr>
+
+<tr>
+  <td><p>Katalina Aguirre</p></td>
+  <td><p>Estudiante</p></td>
+  <td><p>Katalina Aguirre</p></td>
+  <td><p>No me es claro qué función cumple específicamente la aplicación o en qué momentos debe ser usada. El nombre no sé muy bien cómo se pronuncia</p></td>
+  <td><p>Me gustaría que los colores de: quiénes somos, qué es y objetivo fueran diferentes, igualmente me gustaría que cada ícono tuviera el nombre porque no se diferencia muy bien qué es cada cual.</p></td>
+</tr>
+
+<tr>
+  <td><p>Karina Aguirre Giraldo</p></td>
+  <td><p>Estudiante</p></td>
+  <td><p>Karina Aguirre Giraldo</p></td>
+  <td><p>No del todo porque no sé en realidad qué es lo que hace o en sí las generalidades de la aplicación y de qué manera me ayudaría.</p></td>
+  <td><p>Me gusta porque es muy agradable de usar, intuitiva y los colores son lindos. Lo que tengo por sugerir es que sería bueno agregar más estados de ánimo en los emojis de '¿Cómo te sientes hoy?' para que se le haga más fácil a la persona identificarse con ellos. También en cuanto a los iconos de 'música' y 'actividades' me gustaría que hubiera una mayor diferenciación entre ambos puesto que para mí son muy similares y se presta para confundirlos.</p></td>
+</tr>
+
+<tr>
+  <td><p>Alejandro</p></td>
+  <td><p>Trabajador independiente</p></td>
+  <td><p>Alejandro</p></td>
+  <td><p>Si me parece clara forma de llegar a las actividades, escogerlas y el tema del tiempo.</p></td>
+  <td><p>Sería bueno tener acceso al quienes somos, y que es lo que hacen para tener una idea más clara de los objetivos.</p></td>
+</tr>
+
+</table>
