@@ -269,7 +269,7 @@ https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?
 </tr>
 
 <tr>
-  <td><p>Katerin Aguirre </p></td>
+  <td><p>Katerin Aguirre ()</p></td>
   <td><p>Estudiante</p></td>
   <td><p>Katerin Aguirre</p></td>
   <td><p>Si, es bastante amigable con los usuarios y tiene una forma intuitiva.</p></td>
@@ -285,7 +285,7 @@ https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?
 </tr>
 
 <tr>
-  <td><p>Katalina Aguirre</p></td>
+  <td><p>Katalina Aguirre (19 años)</p></td>
   <td><p>Estudiante</p></td>
   <td><p>Katalina Aguirre</p></td>
   <td><p>No me es claro qué función cumple específicamente la aplicación o en qué momentos debe ser usada. El nombre no sé muy bien cómo se pronuncia</p></td>
@@ -293,7 +293,7 @@ https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?
 </tr>
 
 <tr>
-  <td><p>Karina Aguirre Giraldo</p></td>
+  <td><p>Karina Aguirre Giraldo (19 años)</p></td>
   <td><p>Estudiante</p></td>
   <td><p>Karina Aguirre Giraldo</p></td>
   <td><p>No del todo porque no sé en realidad qué es lo que hace o en sí las generalidades de la aplicación y de qué manera me ayudaría.</p></td>
@@ -301,9 +301,9 @@ https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?
 </tr>
 
 <tr>
-  <td><p>Alejandro</p></td>
+  <td><p>Alejandro Saenz (42 años)</p></td>
   <td><p>Trabajador independiente</p></td>
-  <td><p>Alejandro</p></td>
+  <td><p>Alejandro Saenz</p></td>
   <td><p>Si me parece clara forma de llegar a las actividades, escogerlas y el tema del tiempo.</p></td>
   <td><p>Sería bueno tener acceso al quienes somos, y que es lo que hacen para tener una idea más clara de los objetivos.</p></td>
 </tr>
