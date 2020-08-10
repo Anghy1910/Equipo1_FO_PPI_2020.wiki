@@ -269,7 +269,7 @@ https://jamboard.google.com/d/1jO4dGQC8237y42QjqGncJnpEnl1wlMiwK9cb4D8LkIE/edit?
 </tr>
 
 <tr>
-  <td><p>Katerin Aguirre ()</p></td>
+  <td><p>Katerin Aguirre (22)</p></td>
   <td><p>Estudiante</p></td>
   <td><p>Katerin Aguirre</p></td>
   <td><p>Si, es bastante amigable con los usuarios y tiene una forma intuitiva.</p></td>
