@@ -23,7 +23,7 @@
 
 ## <b>Prototipo de alta fidelidad</b>
 
-https://marvelapp.com/prototype/77ed0ca
+https://marvelapp.com/prototype/77ed0ca/screen/70697486
 
 ## <b>Especificación de requisitos</b>
 
