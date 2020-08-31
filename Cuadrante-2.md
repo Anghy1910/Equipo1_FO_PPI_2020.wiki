@@ -44,7 +44,7 @@ https://marvelapp.com/prototype/77ed0ca/screen/70697486
 <tr>
   <td><p>2. Como usuario quiero diversas actividades lúdicas para expresar de mejor manera mis emociones y así mejorar mi inteligencia emocional</p></td>
   <td><p>* Tener varias actividades para escoger </p>
-      <p>* Tener diferentes categorías de actividades</p>
+      <p>* Tener diferentes categorías de actividades y que estén clasificadas</p>
       <p>* Guardar la actividad terminada para el informe </p>
   </td>
 </tr>
@@ -92,6 +92,13 @@ https://marvelapp.com/prototype/77ed0ca/screen/70697486
   <td><p>8. Como usuario quiero preguntas diarias acerca de mi estado de ánimo para llevar un registro</p></td>
   <td><p>* Tener una pregunta diaria sobre el estado de animo </p>
       <p>* Guardar la respuesta a la pregunta diaria </p>
+  </td>
+</tr>
+<tr>
+  <td><p>9. Como usuario quiero recibir puntos al realizar las actividades propuestas para tener más interés en su realización 
+</p></td>
+  <td><p>* Tener los distintos tipos de actividades </p>
+      <p>* Guardar la actividad y su progreso </p>
   </td>
 </tr>
 
